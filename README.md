@@ -13,7 +13,7 @@ An interactive route planner, stage breakdown studio, and GPX repository for the
 * **Total Distance**: `151.2 mi` (`243.3 km`)
 * **Total Elevation Gain**: `+21,788 ft` (`+6,641m`)
 * **Key Destinations**: Maspalomas ➔ Morro de Santiago ➔ Cruz de Tejeda summit ➔ Agaete / Puerto de Las Nieves ➔ Tamadaba Ridge ➔ Presa de las Niñas ➔ Maspalomas.
-* **Proposals P & Q**: Independent stage routing alternatives switchable on the live map and studio.
+* **Proposals P, Q & R**: Independent stage routing alternatives switchable on the live map and studio.
 
 ---
 
@@ -36,3 +36,11 @@ All GPX tracks are available in the [`gpx/`](gpx/) folder:
 * [Q4: Caves Campsite ➔ Agaete ➔ Incredible Wild Camp](gpx/Proposed_Stage_Q4_Caves_Campsite_to_Incredible_Wild_Camp.gpx) (`27.5 mi`, `+5,052 ft`) — *Descends through Agaete and climbs to Tamadaba Ridge*
 * [Q5: Incredible Wild Camp ➔ Presa de las Niñas](gpx/Proposed_Stage_Q5_Incredible_Wild_Camp_to_Presa_de_las_Ninas.gpx) (`32.4 mi`, `+5,522 ft`)
 * [Q6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Proposed_Stage_Q6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
+
+### Proposal R (P-Based Legal Campsite Split: Llanos de la Mimbre via GC-216)
+* [R1: Maspalomas ➔ Morro de Santiago Campsite](gpx/Proposed_Stage_R1_Maspalomas_to_Morro_de_Santiago_Campsite.gpx) (`33.3 mi`, `+5,686 ft`)
+* [R2: Morro de Santiago Campsite ➔ Cruz de Tejeda](gpx/Proposed_Stage_R2_Morro_de_Santiago_Campsite_to_Cruz_de_Tejeda.gpx) (`17.6 mi`, `+3,235 ft`)
+* [R3: Cruz de Tejeda ➔ Agaete](gpx/Proposed_Stage_R3_Cruz_de_Tejeda_to_Agaete.gpx) (`21.1 mi`, `+1,516 ft`)
+* [R4: Agaete ➔ Llanos de la Mimbre (Tamadaba)](gpx/Proposed_Stage_R4_Agaete_to_Llanos_de_la_Mimbre_Tamadaba.gpx) (`27.3 mi`, `+6,529 ft`) — *Takes the paved GC-216 pine-forest loop to the official Cabildo campsite*
+* [R5: Llanos de la Mimbre ➔ Presa de las Niñas](gpx/Proposed_Stage_R5_Llanos_de_la_Mimbre_to_Presa_de_las_Ninas.gpx) (`32.1 mi`, `+4,603 ft`) — *Loops back on GC-216 to rejoin P5 at Cruz de Acusa toward Tejeda*
+* [R6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Proposed_Stage_R6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
