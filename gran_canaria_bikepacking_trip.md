@@ -1,73 +1,165 @@
-# 🚴 Gran Canaria Bikepacking Trip 2026/2027
+# 🚴 Gran Canaria Bikepacking Trip Planning Guide
 
-A comprehensive planning guide and status document compiled from the `2026 EOY Gran Canaria Bikepacking` Google Sheet, the October 19 kickoff call, the `Re: Silex` bike rental email thread, and the group iMessage thread.
+A complete synthesis of your trip details, updated through **December 1, 2026** with the group iMessage updates (including Natalia's Nov 28–Dec 1 Cabildo permit bookings), the `2026 EOY Gran Canaria Bikepacking` Google Sheet, email correspondence, and official Spanish/Canarian government camping regulations.
 
 ---
 
-## 🏨 Confirmed Booked Lodging
+## 🏨 Confirmed Booked Lodging & Campsites
 
-Two key accommodations have officially been booked by **Janice** and **Kim** as of October 26–27, 2026:
+Four key nights and permits have officially been booked by **Janice**, **Kim**, and **Natalia** as of **December 1, 2026**:
 
-| Stage / Dates | Location | Property Name & Details | Booker | Platform & Cost | Cancellation & Amenities |
+| Stage / Dates | Location | Property / Campsite Details | Booker | Platform & Cost | Terms, Amenities & Notes |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| **Day 0: Arrival & Base**<br/>**Dec 27 – 29, 2026**<br/>*(2 Nights)* | **Maspalomas / Playa del Inglés** | **[Servatur Don Miguel - Adults Only](https://www.expedia.com/San-Bartolome-De-Tirajana-Hotels-Servatur-Don-Miguel-Adults-Only.h1956424.Hotel-Information)**<br/>*Av. Tirajana, 30, San Bartolomé de Tirajana* | **Janice Liu** *(Booked Oct 27)* | **Expedia** (~$150/nt) | • **Breakfast included** 🥐🍳<br/>• **Free cancellation until Dec 13, 2026**<br/>• Janice forwarded confirmation email to crew.<br/>• Selected over VRBO bungalow due to host reliability. |
-| **Day 2: Central Summit**<br/>**Dec 30 – 31, 2026**<br/>*(1 Night)* | **Cruz de Tejeda**<br/>*(1,560m)* | **[La Buhardilla del Refugio](https://www.booking.com/hotel/es/la-buhardilla-del-refugio.html)**<br/>*s/n Calle Cruz de Tejeda, 35328* | **Kim Lebioda** *(Booked Oct 26)* | **Booking.com**<br/>**$204 total** *(4 adults)* | • Fits all 4 riders in 1 room/unit.<br/>• **Non-refundable** (approved by group in iMessage).<br/>• Placed right at the summit of Stage 2 at Cruz de Tejeda. |
+| **Day 0: Arrival & Base**<br/>**Dec 27 – 29, 2026**<br/>*(2 Nights)* | **Maspalomas / Playa del Inglés** | **[Servatur Don Miguel - Adults Only](https://www.expedia.com/San-Bartolome-De-Tirajana-Hotels-Servatur-Don-Miguel-Adults-Only.h1956424.Hotel-Information)**<br/>*Av. Tirajana, 30, San Bartolomé de Tirajana* | **Janice Liu** *(Booked Oct 27)* | **Expedia** (~`\$150`/nt) | • **Breakfast included** 🥐🍳<br/>• **Free cancellation until Dec 13, 2026**<br/>• Janice forwarded confirmation email to crew.<br/>• Selected over VRBO bungalow due to host reliability. |
+| **Day 1: South Highlands**<br/>**Dec 29 – 30, 2026**<br/>*(1 Night)* | **Morro de Santiago** *(P1/Q1 Finish, 1,201m)* | **Zona de Acampada Morro de Santiago**<br/>*(Alto del Morro de Santiago, San Bartolomé de Tirajana)* | **Natalia Androsz** *(Booked Nov 30 / Dec 1)* | **Cabildo de Gran Canaria** (`acampadas.grancanaria.com`)<br/>**Free permit** | • Reduced Cabildo zone (**max 10 people / 3 tents**).<br/>• Has vigilante presence, **NO water or toilets** — carry water from San Bartolomé (Tunte).<br/>• ⚠️ *Verify permit lists **Morro de Santiago** (not Altos del Pozo), **4 people**, and **exact tent count (≤ 3)**.* |
+| **Day 2: Central Summit**<br/>**Dec 30 – 31, 2026**<br/>*(1 Night)* | **Cruz de Tejeda**<br/>*(1,560m)* | **[La Buhardilla del Refugio](https://www.booking.com/hotel/es/la-buhardilla-del-refugio.html)**<br/>*s/n Calle Cruz de Tejeda, 35328* | **Kim Lebioda** *(Booked Oct 26)* | **Booking.com**<br/>**\$204 total** *(4 adults)* | • Fits all 4 riders in 1 room/unit.<br/>• **Non-refundable** (approved by group in iMessage).<br/>• Placed right at the summit of Stage 2 at Cruz de Tejeda. |
+| **Day 5: Western Pines**<br/>**Jan 2 – 3, 2027**<br/>*(1 Night)* | **Presa de las Niñas** *(P5/Q5 Finish, 935m)* | **Zona de Acampada Presa de las Niñas**<br/>*(Parque Rural del Nublo, Tejeda)* | **Natalia Androsz** *(Booked Nov 30 / Dec 1)* | **Cabildo de Gran Canaria** (`acampadas.grancanaria.com`)<br/>**Free permit** | • Collective lakeside pine campsite (~100-person capacity).<br/>• ⚠️ *Verify permit lists **4 people** and **exact tent count**.* |
+
+> [!NOTE]
+> **Day 4 (Jan 1 – 2, 2027 — Pending Cabildo Reply):** Natalia attempted to book **Tamadaba (*Llanos de la Mimbre*)** for Jan 1–2, which was not bookable online. She emailed the Cabildo politely asking whether camping there on Jan 1–2 is possible (awaiting reply) and floated **Barranco de Guayedra** as a potential fallback. See the **Official Camping Law & Proposal Q Audit** below before locking in Jan 1–2.
 
 ---
 
-## 👥 The Crew, Contacts & Assignments Summary
+## 👥 The Crew, Contacts & Assignments
 
-| Name | Location / Flight Status | Email Address | Bike Size (Merida Silex) | Assigned Accommodation Bookings |
+| Name | Location / Flight Status | Email Address | Bike Size (Merida Silex) | Assigned Bookings & Responsibilities |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mike Cadelago** | Seattle (Flights needed) | `mikecadelago@gmail.com` | **Size M** (83.5 cm inseam) | **Day 3 / NYE (Dec 31 – Jan 1)**: Artenara<br/>**Day 7 (Jan 4 – 5)**: Maspalomas finish |
-| **Kim Lebioda** | Seattle (Flights needed) | `krlebioda@gmail.com` | **Size XS** | **Day 2 (Dec 30 – 31)**: **BOOKED** (*La Buhardilla del Refugio*)<br/>**Day 6 (Jan 3 – 4)**: Presa de las Niñas / Mogán |
-| **Janice Liu** | NYC (Flights booked; departs Jan 8) | `janice.jy.liu@gmail.com` | **Size XXS** | **Day 0 (Dec 27 – 29)**: **BOOKED** (*Servatur Don Miguel*)<br/>**Day 1 (Dec 29 – 30)**: San Bartolomé de Tirajana (Tunte)<br/>**Post-Ride (Jan 5+)**: Maspalomas *(Looking into later this week)* |
-| **Natalia Androsz** | Coordinator (Flights booked; stays through Jan 16) | `androszn@gmail.com` | Bringing own bike (or Size S) | **Day 4 (Jan 1 – 2)**: Puerto de las Nieves (Agaete)<br/>**Day 5 (Jan 2 – 3)**: La Aldea de San Nicolás |
+| **Mike Cadelago** | **BOOKED ✅** (Dec 26 – Jan 9)<br/>*SMF ➔ LPA (Dec 27) / LPA ➔ SEA (Jan 9)* | `mikecadelago@gmail.com` | **Size M** (83.5 cm inseam) | **Day 3 / NYE (Dec 31 – Jan 1)**: Legal NYE stop (Artenara or Agaete)<br/>**Post-Ride Finish (Jan 3–5)**: Maspalomas |
+| **Kim Lebioda** | **BOOKED ✅** (Dec 26 – Jan 9)<br/>*SMF ➔ LPA (Dec 27) / LPA ➔ SEA (Jan 9)* | `krlebioda@gmail.com` | **Size XS** | **Day 2 (Dec 30 – 31)**: **BOOKED ✅** (*La Buhardilla del Refugio*)<br/>**Day 6/Post-Ride**: Coordinate Mogán / Maspalomas wrap-up |
+| **Janice Liu** | NYC (**BOOKED ✅**; departs Jan 8) | `janice.jy.liu@gmail.com` | **Size XXS** | **Day 0 (Dec 27 – 29)**: **BOOKED ✅** (*Servatur Don Miguel*)<br/>**Day 1**: Covered by Natalia's Cabildo permit (*Morro de Santiago*)<br/>**Post-Ride (Jan 3–7+)**: Maspalomas relaxation + possible **Tenerife ~2 hr ferry day trip** *(Natalia & Kim also interested)* |
+| **Natalia Androsz** | Coordinator (**BOOKED ✅**; stays through Jan 16) | `androszn@gmail.com` | Bringing own bike (or Size S) | • Holds verified **Cabildo de Gran Canaria** permit account (VPN + passport verified Nov 30)<br/>• **BOOKED ✅**: **Day 1 (Morro de Santiago)** & **Day 5 (Presa de las Niñas)**<br/>• **BOOKED & PAID ✅**: All **Life On 2 Wheels** bike rentals (Nov 2)<br/>• Shared **`Gran Canaria 2027`** Google Drive folder (Nov 30)<br/>• **Pending**: Tamadaba Jan 1 inquiry / Day 3–4 legal stops |
 
-* **Venmo Group (Created by Janice)**: [Gran Canaria Venmo Group](https://link.venmo.com/groups/link/5f087cd3-bc4c-4d6c-9b83-4042333089b5) — Log group lodging & rental expenses here.
+* **Venmo Expense Group**: [Gran Canaria Venmo Group](https://link.venmo.com/groups/link/5f087cd3-bc4c-4d6c-9b83-4042333089b5) (created by Janice)
 
 ---
 
-## 📅 Full 7-Day Itinerary & Accommodation Status
+## ✈️ Mike & Kim's Flight Itinerary (Confirmed Nov 3, 2026)
 
-Per the **`Accommodation options`** (`gid=123456789`) and **`Who is booking what accomodation`** (`gid=1462548786`) tabs in the Google Sheet, updated with latest bookings:
+* **Booking Platform**: Capital One Travel (charged to Venture X `*0550`)
+* **Confirmation Codes**:
+  * **British Airways**: `AIEH3L`
+  * **Capital One Travel**: `H-YXKTTR`
+* **Passengers**:
+  * **Michael John Cadelago** (Ticket `#1257570387678` • KTN: `TT118VKXH`)
+  * **Kimberly Renee Lebioda** (Ticket `#1257570387680` • KTN: `990902105`)
+* **Pricing Breakdown**:
+  * Base Fare: \$2,034.00 (\$1,017.00 × 2)
+  * Taxes & Fees: \$1,543.18 (\$771.59 × 2)
+  * Total: \$3,577.18
+  * Venture X Annual Credit: -\$300.00
+  * **Net Charged**: **\$3,277.18**
 
-| Dates | Stage / Route | Location | Assigned Booker | Booking Status | Lodging Details / Options |
+### 🛫 Outbound: Sacramento (SMF) ➔ Gran Canaria (LPA)
+*Total Travel Time: 20h 35m (2 stops)*
+
+1. **Sat, Dec 26, 2026 — 6:00 AM – 11:30 AM**:
+   * **British Airways BA2406** *(Operated by American Airlines)*
+   * Sacramento (SMF) ➔ Dallas/Fort Worth (DFW) | Duration: 3h 30m
+   * *Layover in DFW: 2h 20m*
+2. **Sat, Dec 26, 2026 — 1:50 PM – 6:10 AM (+1 day, Dec 27)**:
+   * **British Airways BA4296** *(Operated by Iberia)*
+   * Dallas/Fort Worth (DFW) ➔ Madrid (MAD) | Duration: 9h 20m
+   * *Layover in MAD: 2h 30m*
+3. **Sun, Dec 27, 2026 — 8:40 AM – 10:35 AM**:
+   * **British Airways BA7151** *(Operated by Iberia)*
+   * Madrid (MAD) ➔ Gran Canaria (LPA) | Duration: 2h 55m
+   * **Arrives LPA Sunday, Dec 27 at 10:35 AM** (ahead of Day 0 basecamp check-in at Servatur Don Miguel).
+
+### 🛬 Return: Gran Canaria (LPA) ➔ London ➔ Seattle (SEA)
+*Multi-city return with overnight London layover (airport change from LGW to LHR)*
+
+1. **Fri, Jan 8, 2027 — 11:45 AM – 4:00 PM**:
+   * **British Airways BA2707** *(Operated by BA Euroflyer)*
+   * Gran Canaria (LPA) ➔ London Gatwick (LGW) | Duration: 4h 15m (Nonstop)
+2. **Overnight London Transfer & Layover (17h 25m)**:
+   * Arrive Gatwick (LGW) Friday, Jan 8 at 4:00 PM.
+   * Transfer to London Heathrow (LHR) overnight.
+3. **Sat, Jan 9, 2027 — 9:25 AM – 11:25 AM**:
+   * **British Airways BA53** *(British Airways)*
+   * London Heathrow (LHR) ➔ Seattle (SEA) | Duration: 10h 00m (Nonstop)
+   * **Arrives SEA Saturday, Jan 9 at 11:25 AM**.
+
+---
+
+## 📅 Full Itinerary & Accommodation Status
+
+Active 6-stage route schedule runs **Dec 29 – Jan 3**, with **Jan 4** available as a buffer/post-ride recovery day before returning rental bikes on **Jan 5**:
+
+| Dates | Stage / Route | Location | Assigned Booker | Booking Status | Lodging / Campsite Details & Options |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **Dec 27 – 29**<br/>*(2 Nights)* | **Day 0: Arrival & Setup** | **Maspalomas** | **Janice** | **BOOKED ✅** | **Servatur Don Miguel - Adults Only** (Breakfast included, free cancel until Dec 13). Basecamp for bike pickup & luggage storage. |
-| **Dec 29 – 30** | **Day 1: Maspalomas to Tunte** | **San Bartolomé de Tirajana (Tunte)** | **Janice** | *Pending* | *Hotel Las Tirajanas* or *El Lagar de Tunte* (Townhouse w/ kitchen). Alt: *Cruz Grande Pine Bivvy* (+2.5 km past Tunte). |
-| **Dec 30 – 31** | **Day 2: Tunte to Cruz de Tejeda** | **Cruz de Tejeda (1,560m)** | **Kim** | **BOOKED ✅** | **La Buhardilla del Refugio** ($204 total, fits 4). Replaced El Garañón to match Cruz de Tejeda summit finish. |
-| **Dec 31 – Jan 1**<br/>*(New Year's Eve)* | **Day 3: Cruz de Tejeda to Artenara** | **Artenara** | **Mike** | *Pending* | *Living Artenara Cave Houses* (Traditional cave home). Host contact required for 1-night NYE stay. |
-| **Jan 1 – 2** | **Day 4: Artenara to Agaete** | **Puerto de Las Nieves (Agaete)** | **Natalia** | *Pending* | *Hotel Puerto de Las Nieves* (4-Star near saltwater pools). Alt: *Zona de Acampada Tamadaba* (pine forest camp). |
-| **Jan 2 – 3** | **Day 5: Agaete to La Aldea** | **La Aldea de San Nicolás** | **Natalia** | *Pending* | *Hotel La Aldea Suites* (Boutique hotel w/ pool). Alt: *Playa de La Aldea Beach Bivvy*. |
-| **Jan 3 – 4** | **Day 6: La Aldea to Presa de las Niñas** | **Highlands / Mogán Valley** | **Kim** | *Pending* | *Sol Mogán Suites* (Valley hotel) or *Zona de Acampada Presa de las Niñas* (Cabildo lakeside camp under pines). |
-| **Jan 4 – 5** | **Day 7: Presa de las Niñas to Maspalomas** | **Maspalomas** | **Mike** *(Jan 4–5)*<br/>**Janice** *(Jan 5+)* | *Pending* | Finish loop, return rental bikes on Jan 5, and reclaim stored bags. Janice researching Jan 5+ post-ride lodging later this week. |
+| **Dec 27 – 29**<br/>*(2 Nights)* | **Day 0: Arrival & Setup** | **Maspalomas** | **Janice** | **BOOKED ✅** | **Servatur Don Miguel - Adults Only** (Breakfast included, free cancel until Dec 13). Basecamp for Dec 28 evening bike pickup & luggage storage. |
+| **Dec 29 – 30** | **Day 1 / Stage 1**: Maspalomas ➔ Morro de Santiago | **Morro de Santiago** *(1,201m)* | **Natalia** | **BOOKED ✅** | **Zona de Acampada Morro de Santiago** (Cabildo free permit). No water or toilets — carry water up from San Bartolomé (Tunte). |
+| **Dec 30 – 31** | **Day 2 / Stage 2**: Morro de Santiago ➔ Cruz de Tejeda | **Cruz de Tejeda** *(1,560m)* | **Kim** | **BOOKED ✅** | **La Buhardilla del Refugio** (\$204 total, fits 4). Right at summit of Stage 2. |
+| **Dec 31 – Jan 1**<br/>*(New Year's Eve)* | **Day 3 / Stage 3**: Cruz de Tejeda ➔ *(Caves)* / Agaete | **Needs Legal NYE Plan** | **Mike** | **Needs Legal Plan ⚠️** | *Q3 "Caves Campsite" is NOT legal.* Either ride +7.3 mi downhill to **Agaete / Puerto de las Nieves** (= Prop P3; hotels/apartments), or stay in **Artenara** (km 92.9 cave houses) / **El Hornillo / San Pedro**. |
+| **Jan 1 – 2**<br/>*(New Year's Day)* | **Day 4 / Stage 4**: Coastal Climb ➔ Tamadaba / Highlands | **Needs Legal Plan** | **Natalia** | **Needs Legal Plan ⚠️** | *Q4 "Incredible Wild Camp" is NOT legal.* Natalia emailed Cabildo about **Llanos de la Mimbre** (Tamadaba campsite, requires GC-216 out-and-back spur). Fallbacks: **Redondo de Guayedra** (pricey eco-resort, tough Day 5), **Artenara/Acusa**, **Tejeda**, or **La Aldea**. |
+| **Jan 2 – 3** | **Day 5 / Stage 5**: Tamadaba Ridge ➔ Presa de las Niñas | **Presa de las Niñas** *(935m)* | **Natalia** | **BOOKED ✅** | **Zona de Acampada Presa de las Niñas** (Cabildo free permit; lakeside pine campsite). |
+| **Jan 3 – 4** | **Day 6 / Stage 6**: Presa de las Niñas ➔ Maspalomas | **Maspalomas** *(Finish)* | **Mike / Janice** | *Pending* | Finish loop at Faro de Maspalomas. Needs indoor Maspalomas booking starting Jan 3 (or Jan 4 if adding a rest day). |
+| **Jan 4 – 5** | **Buffer / Post-Ride + Bike Return (Jan 5)** | **Maspalomas / Tenerife?** | **Janice / Mike** | *Pending* | Buffer riding day if splitting a stage, or Maspalomas beach/pool recovery + possible **Tenerife ferry day trip**. Return LO2W bikes on **Jan 5**. |
 
 ```mermaid
 flowchart LR
-    D0["Day 0 (Dec 27–29)<br/>Maspalomas<br/><b>BOOKED (Janice)</b><br/>Servatur Don Miguel"] --> D1["Day 1 (Dec 29–30)<br/>Tunte<br/><i>Janice</i>"]
+    D0["Day 0 (Dec 27–29)<br/>Maspalomas<br/><b>BOOKED (Janice)</b><br/>Servatur Don Miguel"] --> D1["Day 1 (Dec 29–30)<br/>Morro de Santiago<br/><b>BOOKED (Natalia)</b><br/>Cabildo Permit"]
     D1 --> D2["Day 2 (Dec 30–31)<br/>Cruz de Tejeda<br/><b>BOOKED (Kim)</b><br/>La Buhardilla"]
-    D2 --> D3["Day 3 / NYE (Dec 31–Jan 1)<br/>Artenara<br/><i>Mike</i>"]
-    D3 --> D4["Day 4 (Jan 1–2)<br/>Agaete<br/><i>Natalia</i>"]
-    D4 --> D5["Day 5 (Jan 2–3)<br/>La Aldea<br/><i>Natalia</i>"]
-    D5 --> D6["Day 6 (Jan 3–4)<br/>Presa de las Niñas / Mogán<br/><i>Kim</i>"]
-    D6 --> D7["Day 7 (Jan 4–5)<br/>Maspalomas Finish<br/><i>Mike / Janice</i>"]
+    D2 --> D3["Day 3 / NYE (Dec 31–Jan 1)<br/>Agaete or Artenara<br/><i>Needs Legal Plan</i>"]
+    D3 --> D4["Day 4 / NYD (Jan 1–2)<br/>Tamadaba / Tejeda / Aldea<br/><i>Needs Legal Plan</i>"]
+    D4 --> D5["Day 5 (Jan 2–3)<br/>Presa de las Niñas<br/><b>BOOKED (Natalia)</b><br/>Cabildo Permit"]
+    D5 --> D6["Day 6 (Jan 3–4)<br/>Maspalomas Finish<br/><i>Pending</i>"]
+    D6 --> D7["Jan 4–5<br/>Buffer / Tenerife / Bike Return<br/><i>LO2W Return Jan 5</i>"]
 ```
 
 ---
 
 ## 🚲 Bike Rentals & Gear Updates ([Life On 2 Wheels](https://www.lifeon2wheels.eu/rental/merida-silex-7000))
 
+* **Booking Status**: **PAID & SECURED ✅** — Natalia called **Anja at LO2W** on **November 2, 2026** to finalize payment and lock in the **10% early booking discount** (Kim's original portal booking was cancelled and refunded).
 * **Shop Location**: [Life On 2 Wheels (Maspalomas)](https://maps.app.goo.gl/Q4roSkzKTxaUkYYA9)
-* **Model**: **Merida Silex 7000** gravel bike (€26/day; 10% discount if booked before **Oct 31**).
-* **Early Booking Discount**: Natalia confirmed on Oct 27 that to secure the **10% early discount**, reservations must be booked directly through **Anja at LO2W** rather than the web portal. Kim confirmed to proceed.
-* **Pickup Timing**: Rental runs **Dec 29 – Jan 5**, with **€12/bike early pickup on Sunday evening, Dec 28**, so all gear is packed and bikes are ready for rolling Monday morning.
+* **Model**: **Merida Silex 7000** gravel bike (€26/day base rate before 10% early discount).
+* **Pickup & Return**: Rental runs **Dec 29 – Jan 5**, with **€12/bike early pickup on Sunday evening, Dec 28**, so gear is packed and ready to roll Monday morning. Bikes due back **Jan 5**.
 * **Confirmed Rider Sizing & Gear Selections**:
   * **Janice**: **Size XXS** | Bikepacking bags requested | Bringing own helmet | No insurance | Debating road pedals vs. SPD.
   * **Kim**: **Size XS** | Bikepacking bags requested | Bringing own helmet | No insurance | Leaning toward road pedals/shoes for hike/pedal flexibility.
   * **Mike**: **Size M** (83.5 cm inseam) | Bikepacking bags requested.
   * **Natalia**: Bringing own bike (or Size S) | **€25 box & luggage storage** arranged with LO2W.
 * **Pedal Discussion**: Janice noted ~65% of the route is paved and is considering sticking with road pedals/shoes since she doesn't own SPD shoes. Kim also confirmed road pedals are doable (having used them on prior bikepacking trips).
+
+---
+
+## ⚖️ Official Gran Canaria Camping Law & Proposal Q Audit
+
+Verified against official **Cabildo de Gran Canaria — Servicio de Medio Ambiente** (`grancanaria.com`, `acampadas.grancanaria.com`), **Gobierno de Canarias** legislation (*Boletín Oficial de Canarias*, BOC), and the *Planes Rectores de Uso y Gestión* (**PRUG**) for *Parque Natural de Tamadaba* and *Parque Rural del Nublo*:
+
+### 1. Official Spanish & Canarian Government Rules
+* **Wild Camping (*Acampada Libre*), Bivouacking (*Vivac*), & Roving "Traverse" Camping Are Prohibited:**
+  * Per **Cabildo de Gran Canaria** (`grancanaria.com`), wild camping, bivouacking, and multi-day roving "traverse" camping outside designated areas are **not permitted**. Overnight camping in nature is only legal inside the **8 official Cabildo *Zonas de Acampada*** (free, advance permit required):
+    1. **Morro de Santiago** *(San Bartolomé de Tirajana)* — reduced zone (max 10 people / 3 tents)
+    2. **Presa de las Niñas** *(Tejeda)* — collective lakeside zone (~100 capacity)
+    3. **Llanos de la Mimbre** *(Agaete / Parque Natural de Tamadaba)* — collective forest zone
+    4. **Llanos de la Pez** *(Tejeda)*
+    5. **Altos del Pozo** *(Tejeda)* — reduced zone
+    6. **Llanos del Salado** *(Tejeda)* — reduced zone
+    7. **Bailico** *(Tejeda)*
+    8. **Corral de los Juncos** *(Tejeda)* — *caravans/campervans only*
+  * **Gobierno de Canarias — Decreto 170/2026** (Oct 30, 2026; published **BOC n.º 223**, Nov 9, 2026; full force Feb 9, 2027): Expressly **repeals** the old **Orden de 31 de agosto de 1993** (which previously allowed 24-hour foot *travesía* permits) and prohibits *"cualquier forma de acampada libre o no legalizada"* for leisure/sport/travel (Art. 86), holding both campers and landowners liable. Combined with **Ley 4/2017** (Canary Islands Land & Protected Natural Areas Law) and Cabildo protected-area rules, fines start around **€150** and exceed **€1,500–€3,000+** in protected natural parks.
+  * **Protected Area PRUGs (*Parque Natural de Tamadaba* & *Parque Rural del Nublo*):** Both PRUGs explicitly ban wild camping and bivouacking anywhere outside official designated Cabildo zones.
+* **Permit Mechanics, Group Size & Conditions (`acampadas.grancanaria.com`):**
+  * **Application Window:** Opens on the **1st business day of the previous month** (which is why Dec 1 unlocked January!) and closes **3 days prior** to the stay. A **15-day cooldown** applies between consecutive requests by the same user at the **same** site (you can book different campsites on different nights).
+  * **One Account Is Enough — Verify Headcount & Tents:** One person's reservation covers the group (no need for others to verify Cabildo accounts), **provided the permit explicitly lists all 4 people and exact tent count**. Reduced zones like **Morro de Santiago** cap at **10 people / 3 tents** per permit.
+  * **Hours & Fire Rules:** Stays run **08:00 on check-in day to 12:00 on checkout day**. Portable gas stoves (only on flat, vegetation-free ground) and masonry BBQs are only permitted **08:00–18:00**; open ground fires are strictly banned.
+  * **Weather / Fire Alert Suspensions:** All permits are automatically suspended and sites closed if the Cabildo declares a wildfire, wind, or heat alert (*semáforo de incendios* / INFOGRAN).
+* **⚠️ Mandatory Extra Permit — Finca de Tirma Bicycle Transit Permit (Day 4 / Q4 & P4):**
+  * Riding the ~18 km dirt **Pista de Tirma** inside *Parque Natural de Tamadaba* requires a **free advance bicycle permit** from the Cabildo (daily quota: **50 bikes/day**).
+  * **How to get it:** Email `medioambienteadministrativo@grancanaria.com` at least **5 days in advance** with rider names, ID/passport numbers, date, and number of bicycles. Bikes must stay strictly on the main dirt track (no hiking trails). Hunting closures on Tirma only apply Thursdays/Sundays Aug–Nov (clear for January).
+
+### 2. Stage-by-Stage Proposal Q Legal & Logistics Verdict
+
+| Stage | Proposed Stop | Legal Status | Route Distance & Constraints | Recommended Adjustment |
+| :--- | :--- | :---: | :--- | :--- |
+| **Q1**<br/>*(Dec 29–30)* | **Morro de Santiago Campsite** *(km 53.6 / 33.3 mi)* | **✅ LEGAL & BOOKED** | 0.0 km off-route. Reduced Cabildo zone, vigilante on site, **no water/toilets**. | Verify Natalia's permit says **Morro de Santiago** (not *Altos del Pozo*), **4 people**, and **≤ 3 tents**. Fill water in San Bartolomé (Tunte). |
+| **Q2**<br/>*(Dec 30–31)* | **Cruz de Tejeda** *(km 81.8 / 50.9 mi)* | **✅ LEGAL & BOOKED** | *La Buhardilla del Refugio* (Kim). | No change needed. |
+| **Q3**<br/>*(Dec 31–Jan 1 NYE)* | **Caves Campsite** *(km 104.0 / 64.6 mi)* | **❌ NOT LEGAL** | Not an official Cabildo campsite. Sits in protected Barranco de Agaete / Tamadaba / UNESCO *Risco Caído* cliff zone with rockfall and fine risk. | **Option A (Best fit):** Ride **+7.3 mi (+11.8 km) mostly downhill** into **Agaete / Puerto de las Nieves** (= Proposal P's Stage P3; book NYE hotel/apt).<br/>**Option B:** Stay earlier in **Artenara** (km 92.9, cave houses) or **El Hornillo / San Pedro** rural lodging. |
+| **Q4**<br/>*(Jan 1–2 NYD)* | **Incredible Wild Camp** *(km 148.3 / 92.1 mi)* | **❌ NOT LEGAL** | Wild camp inside *Parque Natural de Tamadaba* (*Finca de Tirma*); strictly prohibited by PRUG & Decreto 170/2026. | **• Llanos de la Mimbre (if Cabildo replies yes):** Legal Cabildo zone in Tamadaba (~1,240m), but **off-route** — from Agaete/Finca de Tirma you climb past Incredible Wild Camp to the GC-210/GC-216 junction (~km 154.2) plus an **~8–9 km paved spur each way** (~16–18 km round trip).<br/>**• Barranco de Guayedra (km 125.3):** **No legal camping** (only the upscale *Redondo de Guayedra* eco-resort), and starting Day 5 there leaves a brutal **46.6 mi (75 km) / ~11,588 ft** climb to Presa de las Niñas.<br/>**• Practical Legal Lodging Stops:** **Artenara / Acusa** (~28 mi from Agaete via Q4) or **Tejeda** (~34.5 mi from Agaete, leaving an easier **17.9 mi / +2,874 ft** on Day 5), or **La Aldea** (5.9 km detour off km 140.4). |
+| **Q5**<br/>*(Jan 2–3)* | **Presa de las Niñas** *(km 200.4 / 124.5 mi)* | **✅ LEGAL & BOOKED** | 0.0 km off-route. Collective Cabildo campsite booked by Natalia. | Verify **4 people & tent count** on permit. Bring water filter & check toilet lock status. |
+| **Q6**<br/>*(Jan 3–4)* | **Maspalomas Finish** *(km 243.2 / 151.1 mi)* | **✅ LEGAL** | Loop finishes at Faro de Maspalomas; beach camping prohibited by municipality. | Book indoor Maspalomas hotel/Airbnb starting Jan 3 (with Jan 4 free for rest/Tenerife before Jan 5 bike return). |
 
 ---
 
@@ -101,14 +193,18 @@ flowchart LR
 
 ---
 
-## ✅ Immediate Action Items (Mike & Kim)
+## ✅ Immediate Action Items (Dec 1 Group Call & Next Steps)
 
-1. **Mike's Lodging Tasks**:
-   - **Day 3 / NYE (Dec 31 – Jan 1 — Artenara)**: Book *Living Artenara Cave Houses* or nearby cave lodging in Artenara.
-   - **Day 7 (Jan 4 – 5 — Maspalomas)**: Book Maspalomas return stay (consider *Servatur Don Miguel* where Janice booked for Day 0, or coordinate with Janice's Jan 5+ booking).
-2. **Kim's Lodging Tasks**:
-   - **Day 6 (Jan 3 – 4 — Presa de las Niñas / Mogán)**: Book *Sol Mogán Suites* or set a reminder for the Dec 1 Cabildo permit portal for *Zona de Acampada Presa de las Niñas*.
-3. **Flight Booking (Mike & Kim)**:
-   - Book Seattle (SEA) ⇄ Gran Canaria (LPA) flights for Dec 27 arrival and Jan 5/6 departure.
-4. **Venmo Log**:
-   - Record Kim's $204 booking (*La Buhardilla*) and Janice's *Servatur Don Miguel* booking in the [Venmo Group](https://link.venmo.com/groups/link/5f087cd3-bc4c-4d6c-9b83-4042333089b5).
+1. **Verify Natalia's Cabildo Campsite Permits (`acampadas.grancanaria.com`)**:
+   - Confirm the **Dec 29–30** permit is specifically **Morro de Santiago** (matching Stage P1/Q1 — not *Altos del Pozo*, which is further up the mountain).
+   - Confirm both **Morro de Santiago (Dec 29–30)** and **Presa de las Niñas (Jan 2–3)** permits list **4 people** and **exact tent count** (reduced zones like Morro de Santiago max out at **10 people / 3 tents**).
+2. **Replace Illegal Wild-Camping Stops on Proposal Q (Dec 31 & Jan 1)**:
+   - **Night 3 / NYE (Dec 31 – Jan 1)**: Choose between pushing +7.3 mi downhill to **Agaete / Puerto de las Nieves** (= Proposal P3) vs. stopping in **Artenara** / **El Hornillo / San Pedro**, and book lodging asap since it's New Year's Eve.
+   - **Night 4 / NYD (Jan 1 – 2)**: Await Cabildo's reply on **Llanos de la Mimbre** (note the ~8–9 km each-way GC-216 paved climb/detour off-route). If unavailable or too far out of the way, choose **Artenara / Acusa**, **Tejeda** (leaves an easier ~18 mi Day 5), **La Aldea**, or **Redondo de Guayedra** (note: no camping in Guayedra, and Day 5 from there is ~46.6 mi / +11,588 ft climbing).
+   - Once decided, update Proposal Q GPX tracks & map layers to match.
+3. **Request Mandatory Finca de Tirma Bicycle Transit Permit (Mid-December)**:
+   - Email `medioambienteadministrativo@grancanaria.com` at least **5 days before Jan 1–2** with rider names, passport numbers, date, and **4 bikes** (free permit, capped at 50 bikes/day).
+4. **Book Post-Ride Maspalomas Lodging (Jan 3–5+) & Align on Tenerife**:
+   - Confirm whether **Jan 4** is a riding buffer day or post-ride beach/pool day (Janice looking into Jan 3–7+ Maspalomas stays and possible **Tenerife ferry day trip**; Mike & Kim depart Jan 8).
+5. **Venmo Log**:
+   - Ensure Kim's **\$204** booking (*La Buhardilla*), Janice's *Servatur Don Miguel* booking, and Natalia's LO2W bike rental payment are logged in the [Venmo Group](https://link.venmo.com/groups/link/5f087cd3-bc4c-4d6c-9b83-4042333089b5).
