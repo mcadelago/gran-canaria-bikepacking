@@ -42,7 +42,7 @@
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 select-none">
-  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V26_HIGH_CONTRAST_OVERLAYS -->
+  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V27_NO_DEFAULT_POPUP -->
   <div class="max-w-7xl mx-auto space-y-4">
     <!-- Top Header & Controls -->
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
@@ -1990,20 +1990,6 @@
     window.addEventListener('load', () => {
       resizeCanvases();
       updateUnitDisplays();
-      if (bookedLodging.length > 0) {
-        const b = bookedLodging[0];
-        showPopup({
-          type: 'booked',
-          bookedObj: b,
-          name: b.name,
-          badge: '🏨 BOOKED (' + b.booker.split(' ')[0] + ')',
-          color: '#2dd4bf',
-          lat: b.lat,
-          lon: b.lon,
-          meta: b.stage + ' • ' + b.dates + ' • ' + fmtEle(b.ele_m) + ' • ' + b.platform + ' (' + b.rate + ')',
-          descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-slate-300 mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
-        });
-      }
     });
   </script>
 </body>
