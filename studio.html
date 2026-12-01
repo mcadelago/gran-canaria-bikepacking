@@ -29,10 +29,20 @@
     ::-webkit-scrollbar-track { background: #090d16; }
     ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
     ::-webkit-scrollbar-thumb:hover { background: #475569; }
+    .map-overlay-surface {
+      background-color: rgba(15, 23, 42, 0.95) !important;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 10px 25px rgba(2, 6, 23, 0.65);
+    }
+    .map-overlay-inner {
+      background-color: rgba(30, 41, 59, 0.92) !important;
+      border-color: rgba(71, 85, 105, 0.75) !important;
+    }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 select-none">
-  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V25_ROUTES_ABCD -->
+  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V26_HIGH_CONTRAST_OVERLAYS -->
   <div class="max-w-7xl mx-auto space-y-4">
     <!-- Top Header & Controls -->
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
@@ -57,7 +67,7 @@
         <button id="btnToggleBasemap" class="px-3 py-1.5 rounded-lg font-semibold border border-indigo-500/60 bg-indigo-500/20 text-indigo-300 flex items-center gap-1.5 transition">
           <span>🗺️</span> Base Map (ON)
         </button>
-        <button id="btnCycleProvider" class="px-2.5 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-[var(--secondary)]/60 text-[var(--foreground)] hover:bg-[var(--secondary)] transition" title="Change Base Map Style">
+        <button id="btnCycleProvider" class="px-2.5 py-1.5 rounded-lg font-medium border border-[var(--border)] bg-slate-800/60 text-[var(--foreground)] hover:bg-[var(--secondary)] transition" title="Change Base Map Style">
           <span id="providerLabel">OpenStreetMap</span> ▾
         </button>
 
@@ -111,35 +121,35 @@
           <canvas id="mapCanvas" class="w-full h-full cursor-grab active:cursor-grabbing"></canvas>
 
           <!-- Floating Zoom Controls -->
-          <div class="absolute top-3 left-3 flex flex-col gap-1 bg-[var(--card)]/90 backdrop-blur border border-[var(--border)] rounded-lg p-1 shadow z-10">
-            <button id="btnZoomIn" class="w-7 h-7 flex items-center justify-center rounded hover:bg-[var(--secondary)] text-sm font-bold" title="Zoom In">+</button>
-            <button id="btnZoomOut" class="w-7 h-7 flex items-center justify-center rounded hover:bg-[var(--secondary)] text-sm font-bold" title="Zoom Out">−</button>
+          <div class="absolute top-3 left-3 flex flex-col gap-1 map-overlay-surface border border-slate-600/80 text-slate-100 rounded-lg p-1 z-10">
+            <button id="btnZoomIn" class="w-7 h-7 flex items-center justify-center rounded hover:bg-slate-700 text-slate-100 text-sm font-bold" title="Zoom In">+</button>
+            <button id="btnZoomOut" class="w-7 h-7 flex items-center justify-center rounded hover:bg-slate-700 text-slate-100 text-sm font-bold" title="Zoom Out">−</button>
           </div>
 
           <!-- Floating Selected POI / Campsite / Lodging Popup Card -->
-          <div id="poiPopup" class="hidden absolute top-3 right-3 max-w-sm w-80 bg-[var(--card)]/95 backdrop-blur-md border-2 border-teal-500/60 rounded-xl p-3.5 shadow-xl space-y-2 z-20">
+          <div id="poiPopup" class="hidden absolute top-3 right-3 max-w-sm w-80 map-overlay-surface border-2 border-teal-500/60 rounded-xl p-3.5 shadow-2xl space-y-2 z-20">
             <div class="flex items-start justify-between gap-2">
               <div>
                 <span id="popupBadge" class="inline-block px-2 py-0.5 rounded text-xs font-bold bg-teal-500/20 text-teal-300 border border-teal-500/40 mb-1">🏨 BOOKED LODGING</span>
                 <h3 id="popupTitle" class="text-sm font-bold text-[var(--foreground)] leading-snug">Property Name</h3>
               </div>
-              <button id="btnClosePopup" class="px-1.5 py-0.5 rounded hover:bg-[var(--secondary)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] text-sm font-bold">✕</button>
+              <button id="btnClosePopup" class="px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white text-sm font-bold border border-slate-600/60">✕</button>
             </div>
-            <div id="popupMeta" class="text-xs font-mono text-[var(--muted-foreground)]">Details</div>
-            <div id="popupDesc" class="text-xs text-[var(--foreground)] leading-relaxed bg-[var(--secondary)]/60 p-2.5 rounded-lg border border-[var(--border)] space-y-1"></div>
+            <div id="popupMeta" class="text-xs font-mono text-slate-300">Details</div>
+            <div id="popupDesc" class="text-xs map-overlay-inner text-slate-100 leading-relaxed p-2.5 rounded-lg border space-y-1"></div>
           </div>
 
           <!-- Floating Stage Filter Bar -->
-          <div class="absolute bottom-3 left-3 right-3 flex flex-col gap-1.5 bg-[var(--card)]/92 backdrop-blur border border-[var(--border)] rounded-lg px-3 py-2 text-xs shadow z-10">
+          <div class="absolute bottom-3 left-3 right-3 flex flex-col gap-1.5 map-overlay-surface border border-slate-600/80 rounded-lg px-3 py-2 text-xs z-10">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-1.5" id="routeStageButtons">
                 <!-- Dynamically rendered based on active route tab (A, B, C, or D) -->
               </div>
               <div class="flex flex-wrap items-center gap-1.5" id="stageButtons">
-                <span class="text-[var(--muted-foreground)] font-medium mr-1">Komoot:</span>
+                <span class="text-slate-300 font-semibold mr-1">Komoot:</span>
               </div>
             </div>
-            <div id="hoverReadout" class="text-[var(--muted-foreground)] font-mono text-xs truncate">
+            <div id="hoverReadout" class="text-slate-200 font-mono text-xs truncate">
               Hover over any marker or track to scrub details, or click a pin to inspect...
             </div>
           </div>
@@ -174,7 +184,7 @@
           <div>
             <!-- Route A vs B vs C vs D Segmented Control & Totals -->
             <div class="flex items-center justify-between mb-2 gap-1.5">
-              <div class="flex items-center gap-0.5 bg-[var(--secondary)]/80 p-0.5 rounded-lg border border-[var(--border)] text-xs font-bold">
+              <div class="flex items-center gap-0.5 bg-slate-800/80 p-0.5 rounded-lg border border-[var(--border)] text-xs font-bold">
                 <button id="btnTabRouteA" class="px-1.5 py-1 rounded bg-[var(--card)] text-lime-400 shadow-sm transition">Route A</button>
                 <button id="btnTabRouteB" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route B</button>
                 <button id="btnTabRouteC" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route C</button>
@@ -187,7 +197,7 @@
 
           <!-- Sidebar Directory Tabs -->
           <div class="pt-2 border-t border-[var(--border)] flex-1 flex flex-col">
-            <div class="grid grid-cols-5 gap-1 bg-[var(--secondary)]/60 p-1 rounded-lg text-xs font-semibold mb-2">
+            <div class="grid grid-cols-5 gap-1 bg-slate-800/60 p-1 rounded-lg text-xs font-semibold mb-2">
               <button id="tabBooked" class="py-1 px-1 rounded bg-[var(--card)] text-teal-300 shadow-sm transition">🏨 Booked</button>
               <button id="tabCamps" class="py-1 px-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">⛺ Camps</button>
               <button id="tabPois" class="py-1 px-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">📍 POIs</button>
@@ -1154,7 +1164,7 @@
         const gainLossStr = fmtGainLoss(st.elevation_up, st.elevation_down);
         const stageLabel = prefix + st.stage + ': ' + st.name.replace(/^Route\s+[ABCD]?\d+:\s*/, '');
 
-        card.className = 'p-2 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/50 ' + hoverBorder + ' cursor-pointer transition flex items-center justify-between text-xs';
+        card.className = 'p-2 rounded-lg border border-[var(--border)] bg-slate-800/60 ' + hoverBorder + ' cursor-pointer transition flex items-center justify-between text-xs';
 
         card.innerHTML =
           '<div>' +
@@ -1295,7 +1305,7 @@
             lat: b.lat,
             lon: b.lon,
             meta: b.stage + ' • ' + b.dates + ' • ' + fmtEle(b.ele_m) + ' • ' + b.platform + ' (' + b.rate + ')',
-            descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-[var(--muted-foreground)] mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
+            descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-slate-300 mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
           });
         };
         container.appendChild(card);
@@ -1342,7 +1352,7 @@
           ? 'p-2.5 rounded-lg border border-green-500/50 bg-green-950/25 hover:border-green-400 cursor-pointer transition space-y-1'
           : (isIll
               ? 'p-2.5 rounded-lg border border-red-500/40 bg-red-950/20 hover:border-red-400 cursor-pointer transition space-y-1'
-              : 'p-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/40 hover:border-amber-400/70 cursor-pointer transition space-y-1');
+              : 'p-2.5 rounded-lg border border-[var(--border)] bg-slate-800/60 hover:border-amber-400/70 cursor-pointer transition space-y-1');
         const statusBadge = isBooked
           ? '<span class="px-1.5 py-0.5 rounded font-mono font-bold bg-green-500/20 text-green-300 border border-green-500/40" style="font-size:10px;">BOOKED ✅</span>'
           : (isIll
@@ -1379,7 +1389,7 @@
       otherPois.forEach(p => {
         const card = document.createElement('div');
         const meta = TYPE_LABELS[p.type] || { badge: '📍 POI', color: '#a855f7' };
-        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/40 hover:border-purple-400/70 cursor-pointer transition space-y-1';
+        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-slate-800/60 hover:border-purple-400/70 cursor-pointer transition space-y-1';
         card.innerHTML =
           '<div class="flex items-center justify-between">' +
             '<span class="text-xs font-bold text-[var(--foreground)]">' + p.name + '</span>' +
@@ -1417,7 +1427,7 @@
       container.innerHTML = '';
       DATA.accom_stops.forEach(s => {
         const card = document.createElement('div');
-        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/40 hover:border-emerald-400/70 cursor-pointer transition space-y-1';
+        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-slate-800/60 hover:border-emerald-400/70 cursor-pointer transition space-y-1';
         card.innerHTML =
           '<div class="flex items-center justify-between">' +
             '<span class="text-xs font-bold text-emerald-400">' + s.day + ': ' + s.name + '</span>' +
@@ -1452,7 +1462,7 @@
       DATA.divergences.forEach(d => {
         const card = document.createElement('div');
         const radStr = fmtDist(d.radius_km);
-        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-[var(--secondary)]/40 hover:border-rose-400/70 cursor-pointer transition space-y-1';
+        card.className = 'p-2.5 rounded-lg border border-[var(--border)] bg-slate-800/60 hover:border-rose-400/70 cursor-pointer transition space-y-1';
         card.innerHTML =
           '<div class="flex items-center justify-between">' +
             '<span class="text-xs font-bold text-rose-400">#' + d.id + ': ' + d.title + '</span>' +
@@ -1715,7 +1725,7 @@
                   lat: b.lat,
                   lon: b.lon,
                   meta: b.stage + ' • ' + b.dates + ' • ' + fmtEle(b.ele_m) + ' • ' + b.platform + ' (' + b.rate + ')',
-                  descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-[var(--muted-foreground)] mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
+                  descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-slate-300 mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
                 };
               }
             });
@@ -1991,7 +2001,7 @@
           lat: b.lat,
           lon: b.lon,
           meta: b.stage + ' • ' + b.dates + ' • ' + fmtEle(b.ele_m) + ' • ' + b.platform + ' (' + b.rate + ')',
-          descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-[var(--muted-foreground)] mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
+          descHtml: '<p>' + b.desc + '</p><p class="mt-2 text-teal-300 font-semibold">✓ ' + b.terms + '</p><p class="text-xs text-slate-300 mt-1">📍 ' + b.address + '</p><p class="mt-2"><a href="' + b.link + '" target="_blank" class="text-teal-400 underline font-bold">View Booking Link ↗</a></p>'
         });
       }
     });
