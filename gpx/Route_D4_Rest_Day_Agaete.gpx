@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Antigravity Route Builder" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata><name>Route D4: Rest Day in Agaete (2nd Night @ Albergue Casa Jalou)</name></metadata>
+  <wpt lat="28.100200" lon="-15.700650"><ele>43.0</ele><name>Rest Day: Albergue Casa Jalou (Agaete)</name></wpt>
+  <trk><name>Route D4: Rest Day in Agaete (2nd Night @ Albergue Casa Jalou)</name><trkseg>
+    <trkpt lat="28.100200" lon="-15.700650"><ele>43.0</ele></trkpt>
+  </trkseg></trk>
+</gpx>

@@ -45,10 +45,10 @@ All GPX tracks are available in the [`gpx/`](gpx/) folder:
 * [C5: Llanos de la Mimbre ➔ Presa de las Niñas](gpx/Route_C5_Llanos_de_la_Mimbre_to_Presa_de_las_Ninas.gpx) (`32.1 mi`, `+4,603 ft`) — *Loops back on GC-216 to rejoin A5 at Cruz de Acusa toward Tejeda*
 * [C6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Route_C6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
 
-### Route D (Balanced A-Based Split: Acusa / Artenara Area)
+### Route D (2 Nights in Agaete @ Albergue Casa Jalou + Full Push to Presa de las Niñas)
 * [D1: Maspalomas ➔ Morro de Santiago Campsite](gpx/Route_D1_Maspalomas_to_Morro_de_Santiago_Campsite.gpx) (`33.3 mi`, `+5,686 ft`)
 * [D2: Morro de Santiago Campsite ➔ Cruz de Tejeda](gpx/Route_D2_Morro_de_Santiago_Campsite_to_Cruz_de_Tejeda.gpx) (`17.6 mi`, `+3,235 ft`)
 * [D3: Cruz de Tejeda ➔ Agaete](gpx/Route_D3_Cruz_de_Tejeda_to_Agaete.gpx) (`21.1 mi`, `+1,516 ft`)
-* [D4: Agaete ➔ Acusa / Artenara Area](gpx/Route_D4_Agaete_to_Acusa_Artenara.gpx) (`28.5 mi`, `+6,604 ft`) — *Stays on the established route up from Agaete to the Acusa / Artenara highland junction*
-* [D5: Acusa / Artenara Area ➔ Presa de las Niñas](gpx/Route_D5_Acusa_Artenara_to_Presa_de_las_Ninas.gpx) (`24.1 mi`, `+3,806 ft`) — *Balanced Day 5 via Tejeda to Presa de las Niñas*
+* [D4: Rest Day in Agaete (2nd Night @ Albergue Casa Jalou)](gpx/Route_D4_Rest_Day_Agaete.gpx) (`0.0 mi`, `+0 ft`) — *Rest day in Agaete (2-night stay Dec 31 – Jan 2)*
+* [D5: Agaete ➔ Presa de las Niñas (Full Push)](gpx/Route_D5_Agaete_to_Presa_de_las_Ninas.gpx) (`52.6 mi`, `+10,410 ft`) — *Full Jan 2 push up Pista de Tirma, through Tejeda to Presa de las Niñas*
 * [D6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Route_D6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
