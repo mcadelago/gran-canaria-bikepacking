@@ -42,7 +42,7 @@
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 select-none">
-  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V28_ROUTE_D_AGAETE_REST_DAY -->
+  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V29_GRADE_ELEVATION_FILL -->
   <div class="max-w-7xl mx-auto space-y-4">
     <!-- Top Header & Controls -->
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
@@ -158,7 +158,12 @@
         <!-- Synchronized Elevation Profile -->
         <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3 shadow-sm">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-            <span id="eleTitle" class="text-xs font-semibold text-[var(--foreground)]">Elevation Profile Comparison (ft) — Synchronized with Route (mi)</span>
+            <div class="flex items-center gap-2">
+              <span id="eleTitle" class="text-xs font-semibold text-[var(--foreground)]">Elevation Profile Comparison (ft) — Synchronized with Route (mi)</span>
+              <button id="btnToggleGradeFill" class="px-2.5 py-0.5 rounded-md text-xs font-bold border border-slate-600 bg-slate-800/80 text-slate-200 hover:bg-slate-700 transition flex items-center gap-1" title="Toggle RideWithGPS-style grade-shaded elevation fill">
+                <span>⛰️</span> <span id="gradeFillLabel">Grade Fill: OFF</span>
+              </button>
+            </div>
             <div class="flex flex-wrap items-center gap-3 text-xs">
               <span class="flex items-center gap-1 text-lime-400 font-semibold"><span class="w-2.5 h-2.5 rounded-sm bg-lime-400"></span> <span id="eleLegendRouteA">Route A (151.2 mi)</span></span>
               <span class="flex items-center gap-1 text-fuchsia-300 font-semibold"><span class="w-2.5 h-2.5 rounded-sm bg-fuchsia-400"></span> <span id="eleLegendRouteB">Route B (151.2 mi)</span></span>
@@ -172,7 +177,16 @@
               <span class="flex items-center gap-1 text-sky-400/80"><span class="w-2.5 h-2.5 rounded-sm bg-sky-400/60"></span> Komoot</span>
             </div>
           </div>
-          <div class="relative" style="height: 125px;">
+          <div id="gradeLegend" class="hidden flex flex-wrap items-center gap-3 text-xs mb-1.5 px-2 py-1 rounded-md bg-slate-900/70 border border-slate-700/60">
+            <span class="text-slate-300 font-semibold">Grade Scale (~500m smoothed):</span>
+            <span class="flex items-center gap-1 text-sky-300"><span class="w-2.5 h-2.5 rounded-sm" style="background:#38bdf8"></span> &lt; 0% (Descent)</span>
+            <span class="flex items-center gap-1 text-green-400"><span class="w-2.5 h-2.5 rounded-sm" style="background:#22c55e"></span> 0–3%</span>
+            <span class="flex items-center gap-1 text-yellow-300"><span class="w-2.5 h-2.5 rounded-sm" style="background:#eab308"></span> 3–6%</span>
+            <span class="flex items-center gap-1 text-orange-400"><span class="w-2.5 h-2.5 rounded-sm" style="background:#f97316"></span> 6–9%</span>
+            <span class="flex items-center gap-1 text-red-400"><span class="w-2.5 h-2.5 rounded-sm" style="background:#ef4444"></span> 9–12%</span>
+            <span class="flex items-center gap-1 text-rose-400"><span class="w-2.5 h-2.5 rounded-sm" style="background:#be123c"></span> 12%+</span>
+          </div>
+          <div class="relative" style="height: 150px;">
             <canvas id="eleCanvas" class="w-full h-full cursor-crosshair"></canvas>
           </div>
         </div>
@@ -233,6 +247,7 @@
       showBasemap: true,
       basemapIndex: 0,
       showBookedLodging: true,
+      showGradeFill: false,
       showRouteA: true,
       showRouteB: false,
       showRouteC: false,
@@ -319,6 +334,60 @@
         badgeCls: 'bg-lime-500/20 text-lime-400 border border-lime-500/40',
         areaFill: 'rgba(163, 230, 53, 0.10)', showKey: 'showRouteA', btnId: 'btnToggleRouteA'
       };
+    }
+
+    function computeSmoothedGrades(points) {
+      if (!points || points.length < 2) return [0];
+      const n = points.length;
+      const grades = new Array(n);
+      for (let i = 0; i < n; i++) {
+        let j = i;
+        while (j > 0 && (points[i][3] - points[j][3]) < 0.25) j--;
+        let k = i;
+        while (k < n - 1 && (points[k][3] - points[i][3]) < 0.25) k++;
+        const ddM = (points[k][3] - points[j][3]) * 1000.0;
+        grades[i] = ddM > 20 ? ((points[k][2] - points[j][2]) / ddM) * 100.0 : 0.0;
+      }
+      return grades;
+    }
+
+    [routeAStages, routeBStages, routeCStages, routeDStages].forEach(list => {
+      list.forEach(st => {
+        st.grades = computeSmoothedGrades(st.points);
+      });
+    });
+    const rwgpsGrades = computeSmoothedGrades(DATA.rwgps || []);
+
+    function gradeToColor(g) {
+      if (g < 0) return { fill: 'rgba(56, 189, 248, 0.24)', stroke: '#38bdf8' };
+      if (g < 3) return { fill: 'rgba(34, 197, 94, 0.48)', stroke: '#4ade80' };
+      if (g < 6) return { fill: 'rgba(234, 179, 8, 0.62)', stroke: '#facc15' };
+      if (g < 9) return { fill: 'rgba(249, 115, 22, 0.74)', stroke: '#fb923c' };
+      if (g < 12) return { fill: 'rgba(239, 68, 68, 0.84)', stroke: '#f87171' };
+      return { fill: 'rgba(190, 18, 60, 0.92)', stroke: '#fb7185' };
+    }
+
+    function drawGradeShadedFill(points, grades, padL, padT, plotW, plotH, maxDistKm, maxEleM) {
+      if (!points || points.length < 2) return;
+      const yBase = padT + plotH;
+      const maxPlotX = padL + plotW;
+      for (let i = 0; i < points.length - 1; i++) {
+        const x0 = padL + (points[i][3] / maxDistKm) * plotW;
+        const y0 = padT + plotH * (1 - Math.max(0, points[i][2]) / maxEleM);
+        const x1 = padL + (points[i + 1][3] / maxDistKm) * plotW;
+        const y1 = padT + plotH * (1 - Math.max(0, points[i + 1][2]) / maxEleM);
+        const x1Right = Math.min(maxPlotX, x1 + 0.6);
+        const segGrade = 0.5 * ((grades[i] || 0) + (grades[i + 1] || 0));
+
+        eleCtx.beginPath();
+        eleCtx.moveTo(x0, yBase);
+        eleCtx.lineTo(x0, y0);
+        eleCtx.lineTo(x1Right, y1);
+        eleCtx.lineTo(x1Right, yBase);
+        eleCtx.closePath();
+        eleCtx.fillStyle = gradeToColor(segGrade).fill;
+        eleCtx.fill();
+      }
     }
 
     const TYPE_LABELS = {
@@ -939,31 +1008,53 @@
         });
       }
 
+      // 2b. RideWithGPS-style Grade-Shaded Area Fill (Primary Visible Route)
+      if (state.showGradeFill) {
+        const fillOrder = [state.selectedRouteTab, 'A', 'B', 'C', 'D'].filter((v, i, a) => a.indexOf(v) === i);
+        let filledPrimary = false;
+        fillOrder.forEach(letter => {
+          if (filledPrimary) return;
+          const cfg = getRouteConfig(letter);
+          if (state[cfg.showKey] && cfg.list.length > 0) {
+            cfg.list.forEach(st => {
+              if (!cfg.activeObj[st.stage]) return;
+              drawGradeShadedFill(st.points, st.grades || [], padL, padT, plotW, plotH, maxDistKm, maxEleM);
+            });
+            filledPrimary = true;
+          }
+        });
+        if (!filledPrimary && state.showRwgps && DATA.rwgps) {
+          drawGradeShadedFill(DATA.rwgps, rwgpsGrades, padL, padT, plotW, plotH, maxDistKm, maxEleM);
+        }
+      }
+
       // 3a. Route A Stages A1–A6 (Foreground Solid)
       if (state.showRouteA && routeAStages.length > 0) {
         routeAStages.forEach(rst => {
           if (!state.activeRouteA[rst.stage]) return;
           const col = A_COLORS[(rst.stage - 1) % A_COLORS.length];
 
-          // Area Fill Under Curve
-          eleCtx.beginPath();
-          let firstX = 0, lastX = 0;
-          rst.points.forEach(([, , ele, dist], i) => {
-            const x = padL + (dist / maxDistKm) * plotW;
-            const y = padT + plotH * (1 - Math.max(0, ele) / maxEleM);
-            if (i === 0) {
-              eleCtx.moveTo(x, padT + plotH);
-              eleCtx.lineTo(x, y);
-              firstX = x;
-            } else {
-              eleCtx.lineTo(x, y);
-            }
-            lastX = x;
-          });
-          eleCtx.lineTo(lastX, padT + plotH);
-          eleCtx.closePath();
-          eleCtx.fillStyle = 'rgba(163, 230, 53, 0.10)';
-          eleCtx.fill();
+          // Area Fill Under Curve (skipped when grade shading is ON)
+          if (!state.showGradeFill) {
+            eleCtx.beginPath();
+            let firstX = 0, lastX = 0;
+            rst.points.forEach(([, , ele, dist], i) => {
+              const x = padL + (dist / maxDistKm) * plotW;
+              const y = padT + plotH * (1 - Math.max(0, ele) / maxEleM);
+              if (i === 0) {
+                eleCtx.moveTo(x, padT + plotH);
+                eleCtx.lineTo(x, y);
+                firstX = x;
+              } else {
+                eleCtx.lineTo(x, y);
+              }
+              lastX = x;
+            });
+            eleCtx.lineTo(lastX, padT + plotH);
+            eleCtx.closePath();
+            eleCtx.fillStyle = 'rgba(163, 230, 53, 0.10)';
+            eleCtx.fill();
+          }
 
           // Dark halo mask
           eleCtx.beginPath();
@@ -998,23 +1089,25 @@
 
           // Area Fill Under Curve when shown without Route A
           if (!state.showRouteA) {
-            eleCtx.beginPath();
-            let lastX = 0;
-            st.points.forEach(([, , ele, dist], i) => {
-              const x = padL + (dist / maxDistKm) * plotW;
-              const y = padT + plotH * (1 - Math.max(0, ele) / maxEleM);
-              if (i === 0) {
-                eleCtx.moveTo(x, padT + plotH);
-                eleCtx.lineTo(x, y);
-              } else {
-                eleCtx.lineTo(x, y);
-              }
-              lastX = x;
-            });
-            eleCtx.lineTo(lastX, padT + plotH);
-            eleCtx.closePath();
-            eleCtx.fillStyle = areaFill;
-            eleCtx.fill();
+            if (!state.showGradeFill) {
+              eleCtx.beginPath();
+              let lastX = 0;
+              st.points.forEach(([, , ele, dist], i) => {
+                const x = padL + (dist / maxDistKm) * plotW;
+                const y = padT + plotH * (1 - Math.max(0, ele) / maxEleM);
+                if (i === 0) {
+                  eleCtx.moveTo(x, padT + plotH);
+                  eleCtx.lineTo(x, y);
+                } else {
+                  eleCtx.lineTo(x, y);
+                }
+                lastX = x;
+              });
+              eleCtx.lineTo(lastX, padT + plotH);
+              eleCtx.closePath();
+              eleCtx.fillStyle = areaFill;
+              eleCtx.fill();
+            }
 
             // Dark halo mask
             eleCtx.beginPath();
@@ -1115,6 +1208,29 @@
         eleCtx.strokeStyle = '#0f172a';
         eleCtx.lineWidth = 2;
         eleCtx.stroke();
+
+        if (typeof state.hoverPt.grade === 'number') {
+          const g = state.hoverPt.grade;
+          const gTxt = (g >= 0 ? '+' : '') + g.toFixed(1) + '%';
+          eleCtx.font = 'bold 10px ui-monospace, SFMono-Regular, Menlo, monospace';
+          const tw = eleCtx.measureText(gTxt).width;
+          const pillW = tw + 10;
+          const pillH = 17;
+          const pillX = x > (padL + plotW - 60) ? (x - pillW - 6) : (x + 6);
+          const pillY = padT + 4;
+          eleCtx.fillStyle = 'rgba(15, 23, 42, 0.92)';
+          eleCtx.strokeStyle = gradeToColor(g).stroke;
+          eleCtx.lineWidth = 1.2;
+          eleCtx.beginPath();
+          eleCtx.roundRect(pillX, pillY, pillW, pillH, 4);
+          eleCtx.fill();
+          eleCtx.stroke();
+          eleCtx.fillStyle = gradeToColor(g).stroke;
+          eleCtx.textAlign = 'center';
+          eleCtx.textBaseline = 'middle';
+          eleCtx.fillText(gTxt, pillX + pillW / 2, pillY + pillH / 2 + 0.5);
+          eleCtx.textBaseline = 'alphabetic';
+        }
       }
     }
 
@@ -1558,6 +1674,18 @@
       updateUnitDisplays();
     };
 
+    // Grade Fill Toggle Button Handler
+    const btnToggleGradeFill = document.getElementById('btnToggleGradeFill');
+    btnToggleGradeFill.onclick = () => {
+      state.showGradeFill = !state.showGradeFill;
+      document.getElementById('gradeFillLabel').textContent = state.showGradeFill ? 'Grade Fill: ON' : 'Grade Fill: OFF';
+      btnToggleGradeFill.className = state.showGradeFill
+        ? 'px-2.5 py-0.5 rounded-md text-xs font-bold border border-amber-500/70 bg-amber-500/20 text-amber-300 hover:bg-amber-500/30 transition flex items-center gap-1'
+        : 'px-2.5 py-0.5 rounded-md text-xs font-bold border border-slate-600 bg-slate-800/80 text-slate-200 hover:bg-slate-700 transition flex items-center gap-1';
+      document.getElementById('gradeLegend').classList.toggle('hidden', !state.showGradeFill);
+      drawElevationProfile();
+    };
+
     // Layer Toggle Buttons
     const btnToggleRouteA = document.getElementById('btnToggleRouteA');
     btnToggleRouteA.onclick = () => {
@@ -1889,11 +2017,15 @@
           if (showFlag && stages.length > 0) {
             stages.forEach(st => {
               if (!activeObj[st.stage]) return;
-              st.points.forEach(([slat, slon, sele, sdist]) => {
+              st.points.forEach(([slat, slon, sele, sdist], idx) => {
                 const d = Math.hypot(slat - lat, (slon - lon) * 0.883);
                 if (d < bestD) {
                   bestD = d;
-                  bestPt = {lat: slat, lon: slon, ele: sele, dist: sdist, source: 'Route ' + prefix + st.stage};
+                  bestPt = {
+                    lat: slat, lon: slon, ele: sele, dist: sdist,
+                    grade: st.grades ? st.grades[idx] : undefined,
+                    source: 'Route ' + prefix + st.stage
+                  };
                 }
               });
             });
@@ -1907,11 +2039,15 @@
           checkMapRoute(cfg.list, state[cfg.showKey], cfg.activeObj, cfg.prefix);
         });
 
-        DATA.rwgps.forEach(([rlat, rlon, rele, rdist]) => {
+        DATA.rwgps.forEach(([rlat, rlon, rele, rdist], idx) => {
           const d = Math.hypot(rlat - lat, (rlon - lon) * 0.883);
           if (d < bestD) {
             bestD = d;
-            bestPt = {lat: rlat, lon: rlon, ele: rele, dist: rdist, source: 'RWGPS'};
+            bestPt = {
+              lat: rlat, lon: rlon, ele: rele, dist: rdist,
+              grade: rwgpsGrades ? rwgpsGrades[idx] : undefined,
+              source: 'RWGPS'
+            };
           }
         });
         DATA.komoot_stages.forEach(st => {
@@ -1926,8 +2062,9 @@
         });
         if (bestPt && bestD < 0.04) {
           state.hoverPt = bestPt;
+          const gradeStr = (typeof bestPt.grade === 'number') ? (' • Grade: ' + (bestPt.grade >= 0 ? '+' : '') + bestPt.grade.toFixed(1) + '%') : '';
           document.getElementById('hoverReadout').textContent =
-            bestPt.source + ' • ' + fmtDist(bestPt.dist) + ' • Elev: ' + fmtEle(bestPt.ele) + ' • (' + bestPt.lat.toFixed(4) + ', ' + bestPt.lon.toFixed(4) + ')';
+            bestPt.source + ' • ' + fmtDist(bestPt.dist) + ' • Elev: ' + fmtEle(bestPt.ele) + gradeStr + ' • (' + bestPt.lat.toFixed(4) + ', ' + bestPt.lon.toFixed(4) + ')';
           drawAll();
         }
       }
@@ -1952,11 +2089,15 @@
         if (showFlag && stages.length > 0) {
           stages.forEach(st => {
             if (!activeObj[st.stage]) return;
-            st.points.forEach(([slat, slon, sele, sdist]) => {
+            st.points.forEach(([slat, slon, sele, sdist], idx) => {
               const diff = Math.abs(sdist - targetDistKm);
               if (diff < bestDiff) {
                 bestDiff = diff;
-                bestPt = {lat: slat, lon: slon, ele: sele, dist: sdist, source: 'Route ' + prefix + st.stage};
+                bestPt = {
+                  lat: slat, lon: slon, ele: sele, dist: sdist,
+                  grade: st.grades ? st.grades[idx] : undefined,
+                  source: 'Route ' + prefix + st.stage
+                };
               }
             });
           });
@@ -1971,18 +2112,23 @@
       });
 
       if (!bestPt) {
-        DATA.rwgps.forEach(([plat, plon, pele, pdist]) => {
+        DATA.rwgps.forEach(([plat, plon, pele, pdist], idx) => {
           const diff = Math.abs(pdist - targetDistKm);
           if (diff < bestDiff) {
             bestDiff = diff;
-            bestPt = {lat: plat, lon: plon, ele: pele, dist: pdist, source: 'RWGPS Track'};
+            bestPt = {
+              lat: plat, lon: plon, ele: pele, dist: pdist,
+              grade: rwgpsGrades ? rwgpsGrades[idx] : undefined,
+              source: 'RWGPS Track'
+            };
           }
         });
       }
       if (bestPt) {
         state.hoverPt = bestPt;
+        const gradeStr = (typeof bestPt.grade === 'number') ? (' • Grade: ' + (bestPt.grade >= 0 ? '+' : '') + bestPt.grade.toFixed(1) + '%') : '';
         document.getElementById('hoverReadout').textContent =
-          'Elevation scrub: ' + bestPt.source + ' • ' + fmtDist(bestPt.dist) + ' • Elev: ' + fmtEle(bestPt.ele) + ' • (' + bestPt.lat.toFixed(4) + ', ' + bestPt.lon.toFixed(4) + ')';
+          'Elevation scrub: ' + bestPt.source + ' • ' + fmtDist(bestPt.dist) + ' • Elev: ' + fmtEle(bestPt.ele) + gradeStr + ' • (' + bestPt.lat.toFixed(4) + ', ' + bestPt.lon.toFixed(4) + ')';
         drawAll();
       }
     });
