@@ -61,6 +61,15 @@
     const routeBStages = DATA.route_b_stages || [];
     const routeCStages = DATA.route_c_stages || [];
     const routeDStages = DATA.route_d_stages || [];
+    const STAGE_DATES = {
+      1: 'Tue, Dec 29',
+      2: 'Wed, Dec 30',
+      3: 'Thu, Dec 31',
+      4: 'Fri, Jan 1',
+      5: 'Sat, Jan 2',
+      6: 'Sun, Jan 3',
+      7: 'Mon, Jan 4'
+    };
 
     const state = {
       unitSystem: 'imperial' // 'imperial' or 'metric'
@@ -168,64 +177,68 @@
       const routeAColors = ['#65a30d', '#0d9488', '#ca8a04', '#e11d48', '#9333ea', '#0284c7'];
       routeAStages.forEach((ast, idx) => {
         const col = routeAColors[idx % routeAColors.length];
+        const dStr = STAGE_DATES[ast.stage] || ('Day ' + ast.stage);
         L.polyline(ast.points.map(p => [p[0], p[1]]), {
           color: col,
           weight: 5.5,
           opacity: 0.95
-        }).bindPopup('<b>' + ast.name + '</b><br/>' + fmtDist(ast.distance_km) + ' | ' + fmtGainLoss(ast.elevation_up, ast.elevation_down)).addTo(routeAGroup);
+        }).bindPopup('<b>' + ast.name + '</b> (' + dStr + ')<br/>' + fmtDist(ast.distance_km) + ' | ' + fmtGainLoss(ast.elevation_up, ast.elevation_down)).addTo(routeAGroup);
 
         L.circleMarker([ast.end_pt[0], ast.end_pt[1]], {
           radius: 8, fillColor: col, color: '#0f172a', weight: 2.5, fillOpacity: 1.0
-        }).bindPopup('<b>A' + ast.stage + ' Finish</b><br/>' + ast.end_label).addTo(routeAGroup);
+        }).bindPopup('<b>A' + ast.stage + ' Finish (' + dStr + ')</b><br/>' + ast.end_label).addTo(routeAGroup);
       });
 
       // Route B Stages (Dashed)
       const routeBColors = ['#db2777', '#ea580c', '#9333ea', '#0891b2', '#ca8a04', '#16a34a'];
       routeBStages.forEach((bst, idx) => {
         const col = routeBColors[idx % routeBColors.length];
+        const dStr = STAGE_DATES[bst.stage] || ('Day ' + bst.stage);
         L.polyline(bst.points.map(p => [p[0], p[1]]), {
           color: col,
           weight: 4.0,
           dashArray: '8, 6',
           opacity: 0.90
-        }).bindPopup('<b>' + bst.name + '</b><br/>' + fmtDist(bst.distance_km) + ' | ' + fmtGainLoss(bst.elevation_up, bst.elevation_down)).addTo(routeBGroup);
+        }).bindPopup('<b>' + bst.name + '</b> (' + dStr + ')<br/>' + fmtDist(bst.distance_km) + ' | ' + fmtGainLoss(bst.elevation_up, bst.elevation_down)).addTo(routeBGroup);
 
         L.circleMarker([bst.end_pt[0], bst.end_pt[1]], {
           radius: 7, fillColor: col, color: '#ffffff', weight: 2.0, fillOpacity: 1.0
-        }).bindPopup('<b>B' + bst.stage + ' Finish</b><br/>' + bst.end_label).addTo(routeBGroup);
+        }).bindPopup('<b>B' + bst.stage + ' Finish (' + dStr + ')</b><br/>' + bst.end_label).addTo(routeBGroup);
       });
 
       // Route C Stages (Cyan palette, C4 ends at Llanos de la Mimbre via GC-216 loop)
       const routeCColors = ['#06b6d4', '#3b82f6', '#8b5cf6', '#10b981', '#f59e0b', '#14b8a6'];
       routeCStages.forEach((cst, idx) => {
         const col = routeCColors[idx % routeCColors.length];
+        const dStr = STAGE_DATES[cst.stage] || ('Day ' + cst.stage);
         L.polyline(cst.points.map(p => [p[0], p[1]]), {
           color: col,
           weight: 4.5,
           opacity: 0.92
-        }).bindPopup('<b>' + cst.name + '</b><br/>' + fmtDist(cst.distance_km) + ' | ' + fmtGainLoss(cst.elevation_up, cst.elevation_down)).addTo(routeCGroup);
+        }).bindPopup('<b>' + cst.name + '</b> (' + dStr + ')<br/>' + fmtDist(cst.distance_km) + ' | ' + fmtGainLoss(cst.elevation_up, cst.elevation_down)).addTo(routeCGroup);
 
         L.circleMarker([cst.end_pt[0], cst.end_pt[1]], {
           radius: 7.5, fillColor: col, color: '#0f172a', weight: 2.0, fillOpacity: 1.0
-        }).bindPopup('<b>C' + cst.stage + ' Finish</b><br/>' + cst.end_label).addTo(routeCGroup);
+        }).bindPopup('<b>C' + cst.stage + ' Finish (' + dStr + ')</b><br/>' + cst.end_label).addTo(routeCGroup);
       });
 
       // Route D Stages (Amber palette, 7 stages: 2 nights Agaete rest day + Llanos de la Mimbre + Presa de las Niñas + Finish)
       const routeDColors = ['#f59e0b', '#10b981', '#38bdf8', '#fb7185', '#a78bfa', '#facc15', '#34d399'];
       routeDStages.forEach((dst, idx) => {
         const col = routeDColors[idx % routeDColors.length];
+        const dStr = STAGE_DATES[dst.stage] || ('Day ' + dst.stage);
         if (dst.points && dst.points.length >= 2) {
           L.polyline(dst.points.map(p => [p[0], p[1]]), {
             color: col,
             weight: 4.5,
             opacity: 0.92
-          }).bindPopup('<b>' + dst.name + '</b><br/>' + fmtDist(dst.distance_km) + ' | ' + fmtGainLoss(dst.elevation_up, dst.elevation_down)).addTo(routeDGroup);
+          }).bindPopup('<b>' + dst.name + '</b> (' + dStr + ')<br/>' + fmtDist(dst.distance_km) + ' | ' + fmtGainLoss(dst.elevation_up, dst.elevation_down)).addTo(routeDGroup);
         }
 
         const isRestDay = dst.distance_km === 0;
         L.circleMarker([dst.end_pt[0], dst.end_pt[1]], {
           radius: 7.5, fillColor: col, color: '#0f172a', weight: 2.0, fillOpacity: 1.0
-        }).bindPopup('<b>D' + dst.stage + (isRestDay ? ' — Rest Day' : ' Finish') + '</b><br/>' + dst.end_label).addTo(routeDGroup);
+        }).bindPopup('<b>D' + dst.stage + (isRestDay ? ' — Rest Day' : ' Finish') + ' (' + dStr + ')</b><br/>' + dst.end_label).addTo(routeDGroup);
       });
 
       // Booked Lodging Layer
