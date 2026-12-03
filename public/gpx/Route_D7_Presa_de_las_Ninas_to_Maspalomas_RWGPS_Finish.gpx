@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Antigravity Route Builder" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Route D6: Presa de las Niñas to Maspalomas (RWGPS Finish)</name></metadata>
+  <metadata><name>Route D7: Presa de las Niñas to Maspalomas (RWGPS Finish)</name></metadata>
   <wpt lat="27.929210" lon="-15.666310"><ele>935.0</ele><name>Start: Presa de las Niñas</name></wpt>
   <wpt lat="27.735770" lon="-15.598660"><ele>6.2</ele><name>End: Maspalomas (Faro de Maspalomas - RWGPS Finish)</name></wpt>
-  <trk><name>Route D6: Presa de las Niñas to Maspalomas (RWGPS Finish)</name><trkseg>
+  <trk><name>Route D7: Presa de las Niñas to Maspalomas (RWGPS Finish)</name><trkseg>
     <trkpt lat="27.929210" lon="-15.666310"><ele>935.0</ele></trkpt>
     <trkpt lat="27.929540" lon="-15.666560"><ele>935.3</ele></trkpt>
     <trkpt lat="27.929660" lon="-15.666310"><ele>934.7</ele></trkpt>

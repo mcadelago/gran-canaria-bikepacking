@@ -45,10 +45,11 @@ All GPX tracks are available in the [`gpx/`](gpx/) folder:
 * [C5: Llanos de la Mimbre ➔ Presa de las Niñas](gpx/Route_C5_Llanos_de_la_Mimbre_to_Presa_de_las_Ninas.gpx) (`32.1 mi`, `+4,603 ft`) — *Loops back on GC-216 to rejoin A5 at Cruz de Acusa toward Tejeda*
 * [C6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Route_C6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
 
-### Route D (2 Nights in Agaete @ Albergue Casa Jalou + Full Push to Presa de las Niñas)
+### Route D (7-Day Plan: 2 Nights Agaete @ Albergue Casa Jalou + Llanos de la Mimbre + Buffer Finish)
 * [D1: Maspalomas ➔ Morro de Santiago Campsite](gpx/Route_D1_Maspalomas_to_Morro_de_Santiago_Campsite.gpx) (`33.3 mi`, `+5,686 ft`)
 * [D2: Morro de Santiago Campsite ➔ Cruz de Tejeda](gpx/Route_D2_Morro_de_Santiago_Campsite_to_Cruz_de_Tejeda.gpx) (`17.6 mi`, `+3,235 ft`)
 * [D3: Cruz de Tejeda ➔ Agaete](gpx/Route_D3_Cruz_de_Tejeda_to_Agaete.gpx) (`21.1 mi`, `+1,516 ft`)
 * [D4: Rest Day in Agaete (2nd Night @ Albergue Casa Jalou)](gpx/Route_D4_Rest_Day_Agaete.gpx) (`0.0 mi`, `+0 ft`) — *Rest day in Agaete (2-night stay Dec 31 – Jan 2)*
-* [D5: Agaete ➔ Presa de las Niñas (Full Push)](gpx/Route_D5_Agaete_to_Presa_de_las_Ninas.gpx) (`52.6 mi`, `+10,410 ft`) — *Full Jan 2 push up Pista de Tirma, through Tejeda to Presa de las Niñas*
-* [D6: Presa de las Niñas ➔ Maspalomas Finish](gpx/Route_D6_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`)
+* [D5: Agaete ➔ Llanos de la Mimbre (Tamadaba)](gpx/Route_D5_Agaete_to_Llanos_de_la_Mimbre_Tamadaba.gpx) (`27.3 mi`, `+6,529 ft`) — *Takes paved GC-216 pine-forest loop to Llanos de la Mimbre Cabildo campsite*
+* [D6: Llanos de la Mimbre ➔ Presa de las Niñas](gpx/Route_D6_Llanos_de_la_Mimbre_to_Presa_de_las_Ninas.gpx) (`32.1 mi`, `+4,603 ft`) — *Loops back on GC-216 via Cruz de Acusa & Tejeda to Presa de las Niñas*
+* [D7: Presa de las Niñas ➔ Maspalomas Finish](gpx/Route_D7_Presa_de_las_Ninas_to_Maspalomas_RWGPS_Finish.gpx) (`26.6 mi`, `+955 ft`) — *Uses Jan 4 buffer day to finish at Faro de Maspalomas*
