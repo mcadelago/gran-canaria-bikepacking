@@ -42,7 +42,7 @@
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased p-4 select-none">
-  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V32_STAGE_DATES -->
+  <!-- INTERACTIVE_ROUTE_AND_CAMPSITE_STUDIO_V33_DEFAULT_ROUTE_D -->
   <div class="max-w-7xl mx-auto space-y-4">
     <!-- Top Header & Controls -->
     <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
@@ -72,7 +72,7 @@
         </button>
 
         <!-- Independent Routes A, B, C & D Layer Toggles -->
-        <button id="btnToggleRouteA" class="px-3 py-1.5 rounded-lg font-semibold border border-lime-500/60 bg-lime-500/20 text-lime-400 flex items-center gap-1.5 transition">
+        <button id="btnToggleRouteA" class="px-3 py-1.5 rounded-lg font-semibold border border-lime-500/60 bg-lime-500/20 text-lime-400 flex items-center gap-1.5 transition" style="opacity:0.45">
           <span class="w-3.5 h-1.5 bg-lime-400 rounded"></span> <span id="routeABtnLabel">Route A (151.2 mi)</span>
         </button>
         <button id="btnToggleRouteB" class="px-3 py-1.5 rounded-lg font-semibold border border-fuchsia-500/60 bg-fuchsia-500/20 text-fuchsia-300 flex items-center gap-1.5 transition" style="opacity:0.45">
@@ -81,7 +81,7 @@
         <button id="btnToggleRouteC" class="px-3 py-1.5 rounded-lg font-semibold border border-cyan-500/60 bg-cyan-500/20 text-cyan-300 flex items-center gap-1.5 transition" style="opacity:0.45">
           <span class="w-3.5 h-1.5 bg-cyan-400 rounded"></span> <span id="routeCBtnLabel">Route C (158.0 mi)</span>
         </button>
-        <button id="btnToggleRouteD" class="px-3 py-1.5 rounded-lg font-semibold border border-amber-500/60 bg-amber-500/20 text-amber-300 flex items-center gap-1.5 transition" style="opacity:0.45">
+        <button id="btnToggleRouteD" class="px-3 py-1.5 rounded-lg font-semibold border border-amber-500/60 bg-amber-500/20 text-amber-300 flex items-center gap-1.5 transition">
           <span class="w-3.5 h-1.5 bg-amber-400 rounded"></span> <span id="routeDBtnLabel">Route D (158.0 mi)</span>
         </button>
 
@@ -198,12 +198,12 @@
             <!-- Route A vs B vs C vs D Segmented Control & Totals -->
             <div class="flex items-center justify-between mb-2 gap-1.5">
               <div class="flex items-center gap-0.5 bg-slate-800/80 p-0.5 rounded-lg border border-[var(--border)] text-xs font-bold">
-                <button id="btnTabRouteA" class="px-1.5 py-1 rounded bg-[var(--card)] text-lime-400 shadow-sm transition">Route A</button>
+                <button id="btnTabRouteA" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route A</button>
                 <button id="btnTabRouteB" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route B</button>
                 <button id="btnTabRouteC" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route C</button>
-                <button id="btnTabRouteD" class="px-1.5 py-1 rounded text-[var(--muted-foreground)] hover:text-[var(--foreground)] transition">Route D</button>
+                <button id="btnTabRouteD" class="px-1.5 py-1 rounded bg-[var(--card)] text-amber-300 shadow-sm transition">Route D</button>
               </div>
-              <span id="routeTotals" class="text-xs text-[var(--muted-foreground)] font-mono">151.2 mi • +21,788 ft</span>
+              <span id="routeTotals" class="text-xs text-[var(--muted-foreground)] font-mono">158.0 mi • +22,523 ft</span>
             </div>
             <div id="routeList" class="space-y-1.5"></div>
           </div>
@@ -242,15 +242,15 @@
 
     const state = {
       unitSystem: 'imperial', // 'imperial' (mi/ft) or 'metric' (km/m)
-      selectedRouteTab: 'A', // 'A', 'B', 'C', or 'D' in the sidebar
+      selectedRouteTab: 'D', // 'A', 'B', 'C', or 'D' in the sidebar
       showBasemap: true,
       basemapIndex: 0,
       showBookedLodging: true,
       showGradeFill: true,
-      showRouteA: true,
+      showRouteA: false,
       showRouteB: false,
       showRouteC: false,
-      showRouteD: false,
+      showRouteD: true,
       showRwgps: true,
       showKomoot: true,
       showCampsites: true,

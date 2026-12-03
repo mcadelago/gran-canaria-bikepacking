@@ -33,14 +33,14 @@
     <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px;">
       <div>
         <h1 id="leafletTitle">🚴 Gran Canaria Route &amp; Campsite Studio</h1>
-        <p id="leafletSubtitle">Independent layers for <b>Route A</b>, <b>B</b>, <b>C</b>, and <b>D</b> (<span id="leafRouteStats">151.2 mi, +21,788 ft</span>). <b>🏨 Booked Lodging</b>, <b>⛺ Campsites</b>, and <b>📍 POIs</b> are interactive.</p>
+        <p id="leafletSubtitle">Independent layers for <b>Route A</b>, <b>B</b>, <b>C</b>, and <b>D</b> (<span id="leafRouteStats">158.0 mi, +22,523 ft</span>). <b>🏨 Booked Lodging</b>, <b>⛺ Campsites</b>, and <b>📍 POIs</b> are interactive.</p>
       </div>
       <div style="display: flex; align-items: center; gap: 8px;">
         <div style="display: flex; align-items: center; background: rgba(30,41,59,0.85); border: 1px solid rgba(255,255,255,0.18); border-radius: 8px; padding: 2px;">
-          <button id="btnLeafletA" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: #a3e635; color: #0f172a; transition: all 0.2s;" title="Show Route A Only">Route A</button>
+          <button id="btnLeafletA" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: transparent; color: #94a3b8; transition: all 0.2s;" title="Show Route A Only">Route A</button>
           <button id="btnLeafletB" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: transparent; color: #94a3b8; transition: all 0.2s;" title="Show Route B Only (Cliff Caves)">Route B</button>
           <button id="btnLeafletC" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: transparent; color: #94a3b8; transition: all 0.2s;" title="Show Route C Only (Tamadaba / Llanos de la Mimbre)">Route C</button>
-          <button id="btnLeafletD" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: transparent; color: #94a3b8; transition: all 0.2s;" title="Show Route D Only (7 Days: 2 Nights Agaete + Llanos de la Mimbre)">Route D</button>
+          <button id="btnLeafletD" style="padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; border: none; cursor: pointer; background: #fbbf24; color: #0f172a; transition: all 0.2s;" title="Show Route D Only (7 Days: 2 Nights Agaete + Llanos de la Mimbre)">Route D</button>
         </div>
         <button id="btnToggleUnitsLeaflet" class="btn-unit-toggle" title="Toggle between Imperial (mi/ft) and Metric (km/m)">
           📏 <span id="leafletUnitLabel">Units: Imperial (mi / ft)</span>
@@ -105,10 +105,10 @@
     // Layer Groups
     const rwgpsGroup = L.layerGroup().addTo(map);
     const komootGroup = L.layerGroup().addTo(map);
-    const routeAGroup = L.layerGroup().addTo(map);
+    const routeAGroup = L.layerGroup();
     const routeBGroup = L.layerGroup();
     const routeCGroup = L.layerGroup();
-    const routeDGroup = L.layerGroup();
+    const routeDGroup = L.layerGroup().addTo(map);
     const bookedGroup = L.layerGroup().addTo(map);
     const campsiteGroup = L.layerGroup().addTo(map);
     const otherPoiGroup = L.layerGroup();
@@ -355,9 +355,9 @@
     function updateLeafletUnits() {
       const isImp = state.unitSystem === 'imperial';
       document.getElementById('leafletUnitLabel').textContent = isImp ? 'Units: Imperial (mi / ft)' : 'Units: Metric (km / m)';
-      const aDist = routeAStages.reduce((acc, st) => acc + st.distance_km, 0);
-      const aGain = routeAStages.reduce((acc, st) => acc + st.elevation_up, 0);
-      document.getElementById('leafRouteStats').textContent = fmtDist(aDist) + ', +' + fmtEle(aGain);
+      const dDist = routeDStages.reduce((acc, st) => acc + st.distance_km, 0);
+      const dGain = routeDStages.reduce((acc, st) => acc + st.elevation_up, 0);
+      document.getElementById('leafRouteStats').textContent = fmtDist(dDist) + ', +' + fmtEle(dGain);
       buildLayers();
     }
 
