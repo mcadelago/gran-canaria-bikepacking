@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gpx version="1.1" creator="Antigravity Route Builder" xmlns="http://www.topografix.com/GPX/1/1">
-  <metadata><name>Route D2: Morro de Santiago Campsite to Cruz de Tejeda (K2 End)</name></metadata>
+  <metadata><name>Route D2: Morro de Santiago Campsite to Cruz de Tejeda (La Buhardilla)</name></metadata>
   <wpt lat="27.929080" lon="-15.623300"><ele>1201.0</ele><name>Start: Morro de Santiago Campsite</name></wpt>
-  <wpt lat="28.005441" lon="-15.599449"><ele>1517.7</ele><name>End: Cruz de Tejeda (K2 End)</name></wpt>
-  <trk><name>Route D2: Morro de Santiago Campsite to Cruz de Tejeda (K2 End)</name><trkseg>
+  <wpt lat="28.006655" lon="-15.599744"><ele>1517.0</ele><name>End: La Buhardilla del Refugio (Cruz de Tejeda)</name></wpt>
+  <trk><name>Route D2: Morro de Santiago Campsite to Cruz de Tejeda (La Buhardilla)</name><trkseg>
     <trkpt lat="27.929080" lon="-15.623300"><ele>1201.0</ele></trkpt>
     <trkpt lat="27.929090" lon="-15.623120"><ele>1201.1</ele></trkpt>
     <trkpt lat="27.929150" lon="-15.623080"><ele>1201.0</ele></trkpt>
@@ -1099,5 +1099,25 @@
     <trkpt lat="28.005060" lon="-15.598920"><ele>1521.6</ele></trkpt>
     <trkpt lat="28.005660" lon="-15.599280"><ele>1517.7</ele></trkpt>
     <trkpt lat="28.005441" lon="-15.599449"><ele>1517.7</ele></trkpt>
+    <trkpt lat="28.005448" lon="-15.599446"><ele>1519.2</ele></trkpt>
+    <trkpt lat="28.005435" lon="-15.599392"><ele>1519.2</ele></trkpt>
+    <trkpt lat="28.005448" lon="-15.599371"><ele>1518.8</ele></trkpt>
+    <trkpt lat="28.005316" lon="-15.599270"><ele>1518.7</ele></trkpt>
+    <trkpt lat="28.005411" lon="-15.599136"><ele>1518.9</ele></trkpt>
+    <trkpt lat="28.005664" lon="-15.599281"><ele>1518.7</ele></trkpt>
+    <trkpt lat="28.005688" lon="-15.599283"><ele>1518.3</ele></trkpt>
+    <trkpt lat="28.005706" lon="-15.599274"><ele>1518.1</ele></trkpt>
+    <trkpt lat="28.005740" lon="-15.599239"><ele>1517.8</ele></trkpt>
+    <trkpt lat="28.005886" lon="-15.599385"><ele>1517.6</ele></trkpt>
+    <trkpt lat="28.005927" lon="-15.599442"><ele>1517.2</ele></trkpt>
+    <trkpt lat="28.005940" lon="-15.599475"><ele>1516.7</ele></trkpt>
+    <trkpt lat="28.005993" lon="-15.599474"><ele>1516.7</ele></trkpt>
+    <trkpt lat="28.006048" lon="-15.599483"><ele>1516.8</ele></trkpt>
+    <trkpt lat="28.006224" lon="-15.599549"><ele>1516.7</ele></trkpt>
+    <trkpt lat="28.006213" lon="-15.599620"><ele>1516.3</ele></trkpt>
+    <trkpt lat="28.006288" lon="-15.599660"><ele>1516.2</ele></trkpt>
+    <trkpt lat="28.006567" lon="-15.599724"><ele>1516.6</ele></trkpt>
+    <trkpt lat="28.006624" lon="-15.599737"><ele>1516.8</ele></trkpt>
+    <trkpt lat="28.006655" lon="-15.599744"><ele>1517.0</ele></trkpt>
   </trkseg></trk>
 </gpx>
