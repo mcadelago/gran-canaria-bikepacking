@@ -48,6 +48,15 @@
         <a href="studio.html" style="background: rgba(163,230,53,0.15); color: #a3e635; border: 1px solid rgba(163,230,53,0.3); border-radius: 6px; padding: 4px 9px; font-size: 11px; font-weight: 700; text-decoration: none; white-space: nowrap; transition: all 0.2s;">📊 Studio ➔</a>
       </div>
     </div>
+    <div id="rwgpsQuickLinks" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 8px; padding-top: 7px; border-top: 1px solid rgba(255,255,255,0.1); font-size: 11px;">
+      <span style="color: #fdba74; font-weight: 700;">RideWithGPS (Route D):</span>
+      <a href="https://ridewithgps.com/routes/58157602" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 1 (Dec 29): Maspalomas to Morro de Santiago">D1 ↗</a>
+      <a href="https://ridewithgps.com/routes/58157603" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 2 (Dec 30): Morro de Santiago to Cruz de Tejeda">D2 ↗</a>
+      <a href="https://ridewithgps.com/routes/58157604" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 3 (Dec 31): Cruz de Tejeda to Agaete">D3 ↗</a>
+      <a href="https://ridewithgps.com/routes/58157605" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 5 (Jan 2): Agaete to Llanos de la Mimbre">D5 ↗</a>
+      <a href="https://ridewithgps.com/routes/58157606" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 6 (Jan 3): Llanos de la Mimbre to Presa de las Niñas">D6 ↗</a>
+      <a href="https://ridewithgps.com/routes/58157607" target="_blank" rel="noopener noreferrer" style="background: rgba(249,115,22,0.18); color: #fdba74; border: 1px solid rgba(249,115,22,0.45); border-radius: 5px; padding: 2px 7px; font-weight: 700; text-decoration: none;" title="Day 7 (Jan 4): Presa de las Niñas to Maspalomas">D7 ↗</a>
+    </div>
   </div>
   <div id="map"></div>
 
@@ -69,6 +78,14 @@
       5: 'Sat, Jan 2',
       6: 'Sun, Jan 3',
       7: 'Mon, Jan 4'
+    };
+    const ROUTE_D_RWGPS_LINKS = {
+      1: 'https://ridewithgps.com/routes/58157602',
+      2: 'https://ridewithgps.com/routes/58157603',
+      3: 'https://ridewithgps.com/routes/58157604',
+      5: 'https://ridewithgps.com/routes/58157605',
+      6: 'https://ridewithgps.com/routes/58157606',
+      7: 'https://ridewithgps.com/routes/58157607'
     };
 
     const state = {
@@ -160,7 +177,7 @@
 
       // RWGPS
       L.polyline(DATA.rwgps.map(p => [p[0], p[1]]), { color: '#f97316', weight: 3.5, opacity: 0.65 })
-        .bindPopup('<b>RideWithGPS #42257354</b><br/>' + fmtDist(240.4) + ' | +' + fmtEle(6491)).addTo(rwgpsGroup);
+        .bindPopup('<b>RideWithGPS #42257354</b><br/>' + fmtDist(240.4) + ' | +' + fmtEle(6491) + '<br/><a href="https://ridewithgps.com/routes/42257354" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:5px;color:#ea580c;font-weight:700;">Open Master Loop on RideWithGPS ↗</a>').addTo(rwgpsGroup);
 
       // Komoot
       const stageColors = ['#0284c7', '#0891b2', '#4f46e5', '#9333ea', '#db2777', '#e11d48'];
@@ -227,18 +244,22 @@
       routeDStages.forEach((dst, idx) => {
         const col = routeDColors[idx % routeDColors.length];
         const dStr = STAGE_DATES[dst.stage] || ('Day ' + dst.stage);
+        const rwgpsUrl = ROUTE_D_RWGPS_LINKS[dst.stage];
+        const rwgpsLinkHtml = rwgpsUrl
+          ? '<br/><a href="' + rwgpsUrl + '" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin-top:6px;padding:3px 8px;border-radius:5px;background:#f97316;color:#ffffff;font-weight:700;font-size:11px;text-decoration:none;">Open Day ' + dst.stage + ' on RideWithGPS ↗</a>'
+          : '';
         if (dst.points && dst.points.length >= 2) {
           L.polyline(dst.points.map(p => [p[0], p[1]]), {
             color: col,
             weight: 4.5,
             opacity: 0.92
-          }).bindPopup('<b>' + dst.name + '</b> (' + dStr + ')<br/>' + fmtDist(dst.distance_km) + ' | ' + fmtGainLoss(dst.elevation_up, dst.elevation_down)).addTo(routeDGroup);
+          }).bindPopup('<b>' + dst.name + '</b> (' + dStr + ')<br/>' + fmtDist(dst.distance_km) + ' | ' + fmtGainLoss(dst.elevation_up, dst.elevation_down) + rwgpsLinkHtml).addTo(routeDGroup);
         }
 
         const isRestDay = dst.distance_km === 0;
         L.circleMarker([dst.end_pt[0], dst.end_pt[1]], {
           radius: 7.5, fillColor: col, color: '#0f172a', weight: 2.0, fillOpacity: 1.0
-        }).bindPopup('<b>D' + dst.stage + (isRestDay ? ' — Rest Day' : ' Finish') + ' (' + dStr + ')</b><br/>' + dst.end_label).addTo(routeDGroup);
+        }).bindPopup('<b>D' + dst.stage + (isRestDay ? ' — Rest Day' : ' Finish') + ' (' + dStr + ')</b><br/>' + dst.end_label + rwgpsLinkHtml).addTo(routeDGroup);
       });
 
       // Booked Lodging Layer

@@ -310,6 +310,14 @@
       6: 'Sun, Jan 3',
       7: 'Mon, Jan 4'
     };
+    const ROUTE_D_RWGPS_LINKS = {
+      1: 'https://ridewithgps.com/routes/58157602',
+      2: 'https://ridewithgps.com/routes/58157603',
+      3: 'https://ridewithgps.com/routes/58157604',
+      5: 'https://ridewithgps.com/routes/58157605',
+      6: 'https://ridewithgps.com/routes/58157606',
+      7: 'https://ridewithgps.com/routes/58157607'
+    };
 
     function getRouteConfig(letter) {
       if (letter === 'B') {
@@ -1291,6 +1299,7 @@
         const distStr = fmtDist(st.distance_km);
         const gainLossStr = fmtGainLoss(st.elevation_up, st.elevation_down);
         const stageLabel = prefix + st.stage + ': ' + st.name.replace(/^Route\s+[ABCD]?\d+:\s*/, '');
+        const rwgpsUrl = prefix === 'D' ? ROUTE_D_RWGPS_LINKS[st.stage] : null;
 
         card.className = 'p-2 rounded-lg border border-[var(--border)] bg-slate-800/60 ' + hoverBorder + ' cursor-pointer transition flex items-center justify-between gap-2 text-xs';
 
@@ -1303,9 +1312,11 @@
               (isRestDay ? (distStr + ' • Rest Day (0 climb)') : (distStr + ' • ' + gainLossStr)) +
             '</div>' +
           '</div>' +
-          '<div class="text-right shrink-0 flex flex-col items-end gap-0.5">' +
+          '<div class="text-right shrink-0 flex flex-col items-end gap-1">' +
             '<span class="text-xs font-semibold px-2 py-0.5 rounded whitespace-nowrap ' + badgeCls + '">' + dateStr + '</span>' +
-            (isRestDay ? '<span class="text-[10px] font-semibold text-amber-300/90 uppercase tracking-wide">Rest Day</span>' : '') +
+            (rwgpsUrl
+              ? '<a href="' + rwgpsUrl + '" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="inline-flex items-center gap-0.5 text-[11px] font-bold px-2 py-0.5 rounded bg-orange-500/20 text-orange-300 border border-orange-500/40 hover:bg-orange-500/35 hover:text-orange-200 transition whitespace-nowrap" title="Open Day ' + st.stage + ' on RideWithGPS">RWGPS ↗</a>'
+              : (isRestDay ? '<span class="text-[10px] font-semibold text-amber-300/90 uppercase tracking-wide">Rest Day</span>' : '')) +
           '</div>';
 
         card.onclick = () => {
@@ -1313,6 +1324,9 @@
           state.centerLat = midPt[0];
           state.centerLon = midPt[1];
           state.zoom = 11.5;
+          const rwgpsPopupHtml = rwgpsUrl
+            ? '<p class="mt-2"><a href="' + rwgpsUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-orange-500/20 text-orange-300 border border-orange-500/40 hover:bg-orange-500/35 font-bold text-xs transition">Open Day ' + st.stage + ' on RideWithGPS ↗</a></p>'
+            : '';
           showPopup({
             type: 'route',
             stageObj: st,
@@ -1322,7 +1336,7 @@
             lat: st.end_pt[0],
             lon: st.end_pt[1],
             meta: dateStr + ' • ' + (isRestDay ? (distStr + ' • Rest Day (' + st.end_label + ')') : (distStr + ' • ' + gainLossStr + ' (Ends @ ' + st.end_label + ')')),
-            descHtml: '<p><b>Date:</b> ' + dateStr + '</p><p class="mt-1">Follows <b>Route ' + prefix + '</b> into <b>' + st.end_label + '</b>.</p>'
+            descHtml: '<p><b>Date:</b> ' + dateStr + '</p><p class="mt-1">Follows <b>Route ' + prefix + '</b> into <b>' + st.end_label + '</b>.</p>' + rwgpsPopupHtml
           });
         };
         container.appendChild(card);
